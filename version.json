@@ -1,7 +1,7 @@
 {
-    "apkUrl": "https://github.com/jemangr/neuralis-releases/releases/download/v2.0.7/Neuralis-ZeroHour.apk",
-    "releaseUrl": "https://github.com/jemangr/neuralis-releases/releases/tag/v2.0.7",
-    "versionCode": 31,
-    "version": "2.0.7",
-    "notes": "No glowing rings around building bases, the Faraday Core glow stays on the core, the 3D Printer is an open cutaway, and the Trust label is no longer cut off."
+    "apkUrl": "https://github.com/jemangr/neuralis-releases/releases/download/v2.0.8/Neuralis-ZeroHour.apk",
+    "releaseUrl": "https://github.com/jemangr/neuralis-releases/releases/tag/v2.0.8",
+    "versionCode": 32,
+    "version": "2.0.8",
+    "notes": "No more cyan glow in the bunker: the corridors, gate pads, charging station and drone trails are plain metal and soft light. The 3D Printer keeps its open cutaway."
 }
