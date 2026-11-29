@@ -30,23 +30,27 @@ You are their commander. Build, research, defend and strike back.
 - **Stay hidden** – balance the EMP shield, reactor heat, trust and panic while AETHER scans for you.
 - **Defend the gate** – *Drone Swarm Intercept*: place and merge turrets to hold the perimeter for 60 seconds. Your first battle is guided step by step.
 - **Lead heroes and drones** – recruit 8 heroes with combat skills and send drone squads (T1–T10) across a 3D surface map: outposts, rival bunkers, resource nodes and a boss.
-- **Play together** – join a Syndicate, help allies build faster, rally against bosses and chat.
+- **Smarter economy** – a vault keeps part of your stock safe from raiders, sealed supply packs grow with your Core, and boosts never overwrite a stronger one.
+- **Real battles** – a role triangle (Striker > Bulwark > Phantom > Striker), round-by-round fights with a full report, and wounded drones you can repair instead of losing.
+- **Grow your heroes** – earn stars step by step, put a hero in command of a building, and send idle heroes on missions.
+- **Something every day** – radar scans, weekly protocols, a 4-hour reward cycle, an offline scout chest and a login streak.
+- **Play together** – join a Syndicate: help each other build, donate to tech, summon a boss with bait, hold the line against AETHER waves twice a day, and spend points in the Syndicate store.
 - **Your progress, everywhere** – automatic cloud save and a recovery code to move to a new phone. No sign-in required.
 - **English and Greek** – the game starts in your device's language.
 
 ## Screenshots
 
 <p align="center">
-  <img src="previews/v208_home_en.jpg" width="200" alt="Your bunker" />
-  <img src="previews/v208_upgrade_gems_en.jpg" width="200" alt="Upgrade now with diamonds" />
-  <img src="previews/v208_store_gems_en.jpg" width="200" alt="The pack that covers your upgrade" />
-  <img src="previews/v208_market_en.jpg" width="200" alt="Supply &amp; VIP Exchange" />
+  <img src="previews/v210_home_en.jpg" width="200" alt="Your bunker" />
+  <img src="previews/v210_resources_en.jpg" width="200" alt="Resources and the vault" />
+  <img src="previews/v210_daily_en.jpg" width="200" alt="Daily rewards and streak" />
+  <img src="previews/v210_syndicate_en.jpg" width="200" alt="Syndicate HQ" />
 </p>
 <p align="center">
-  <img src="previews/v208_drones_en.jpg" width="200" alt="Upgrade your drones" />
-  <img src="previews/v208_home_el.jpg" width="200" alt="Fully translated in Greek" />
-  <img src="previews/v208_upgrade_gems_el.jpg" width="200" alt="Upgrade in Greek" />
-  <img src="previews/v208_market_el.jpg" width="200" alt="Exchange in Greek" />
+  <img src="previews/v210_battle_en.jpg" width="200" alt="Battle report" />
+  <img src="previews/v210_heroes_en.jpg" width="200" alt="Heroes and missions" />
+  <img src="previews/v210_home_el.jpg" width="200" alt="Fully translated in Greek" />
+  <img src="previews/v210_syndicate_el.jpg" width="200" alt="Syndicate in Greek" />
 </p>
 
 ## Get the game

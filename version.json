@@ -1,7 +1,7 @@
 {
-    "apkUrl": "https://github.com/jemangr/neuralis-releases/releases/download/v2.0.8/Neuralis-ZeroHour.apk",
-    "releaseUrl": "https://github.com/jemangr/neuralis-releases/releases/tag/v2.0.8",
-    "versionCode": 32,
-    "version": "2.0.8",
-    "notes": "No more cyan glow in the bunker: the corridors, gate pads, charging station and drone trails are plain metal and soft light. The 3D Printer keeps its open cutaway."
+    "apkUrl": "https://github.com/jemangr/neuralis-releases/releases/download/v2.1.0/Neuralis-ZeroHour.apk",
+    "releaseUrl": "https://github.com/jemangr/neuralis-releases/releases/tag/v2.1.0",
+    "versionCode": 33,
+    "version": "2.1.0",
+    "notes": "The biggest update so far: a vault for your resources, round-by-round battles with wounded drones, hero star steps and missions, daily radar and weekly protocols, and Syndicates with a bait boss, AETHER waves and a store."
 }
