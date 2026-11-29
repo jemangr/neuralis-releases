@@ -36,6 +36,8 @@ You are their commander. Build, research, defend and strike back.
 - **Something every day** – radar scans, weekly protocols, a 4-hour reward cycle, an offline scout chest and a login streak.
 - **Go deeper** – unlock a doctrine tree, dig layer by layer for rare components, craft Commander gear and break into sealed vaults with a daily key, then try their hard mode.
 - **Field operations** – raise drone companions and fuse them into stronger ranks, run supply convoys, move your base across the map and climb the arena ladder every week.
+- **A fresh new look** – redesigned command, heroes, recruitment, surface map, squad dispatch, battle and research lab screens.
+- **Mini-game events** – rotating events with three arcade games (Dark Frequency, Satellite Fall and Vault Zero), each with its own event pass and store.
 - **Play together** – join a Syndicate: help each other build, donate to tech, summon a boss with bait, hold the line against AETHER waves twice a day, and spend points in the Syndicate store.
 - **Your progress, everywhere** – automatic cloud save and a recovery code to move to a new phone. No sign-in required.
 - **English and Greek** – the game starts in your device's language.
@@ -43,16 +45,16 @@ You are their commander. Build, research, defend and strike back.
 ## Screenshots
 
 <p align="center">
-  <img src="previews/v220_doctrine_en.jpg" width="200" alt="Doctrine tree" />
-  <img src="previews/v220_excavation_en.jpg" width="200" alt="Excavation" />
-  <img src="previews/v220_gear_en.jpg" width="200" alt="Commander gear" />
-  <img src="previews/v220_vaults_en.jpg" width="200" alt="Vaults" />
+  <img src="previews/v221_heroes_en.jpg" width="200" alt="Heroes" />
+  <img src="previews/v221_recruitment_en.jpg" width="200" alt="Hero recruitment" />
+  <img src="previews/v221_map_en.jpg" width="200" alt="Surface map" />
+  <img src="previews/v221_dispatch_en.jpg" width="200" alt="Squad dispatch" />
 </p>
 <p align="center">
-  <img src="previews/v220_companions_en.jpg" width="200" alt="Companions" />
-  <img src="previews/v220_arena_en.jpg" width="200" alt="Arena" />
-  <img src="previews/v220_doctrine_el.jpg" width="200" alt="Fully translated in Greek" />
-  <img src="previews/v220_companions_el.jpg" width="200" alt="Companions in Greek" />
+  <img src="previews/v221_battle_en.jpg" width="200" alt="Drone Swarm Intercept battle" />
+  <img src="previews/v221_lab_en.jpg" width="200" alt="Research lab" />
+  <img src="previews/v221_heroes_el.jpg" width="200" alt="Fully translated in Greek" />
+  <img src="previews/v221_map_el.jpg" width="200" alt="Surface map in Greek" />
 </p>
 
 ## Get the game
