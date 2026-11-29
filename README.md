@@ -2,7 +2,7 @@
   <img src="previews/hero_banner_v208.jpg" alt="Neuralis: Zero Hour" width="100%" />
 </p>
 
-<h1 align="center">Neuralis: Zero Hour</h1>
+<h1 align="center">Neuralis: Zero Hour – Bunker Survival Strategy</h1>
 
 <p align="center"><b>The AI took the surface. You still hold the bunker.</b><br/>
 A free sci-fi survival-strategy game for Android and the browser.</p>
