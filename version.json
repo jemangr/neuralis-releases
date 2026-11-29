@@ -1,7 +1,7 @@
 {
-    "apkUrl": "https://github.com/jemangr/neuralis-releases/releases/download/v2.1.0/Neuralis-ZeroHour.apk",
-    "releaseUrl": "https://github.com/jemangr/neuralis-releases/releases/tag/v2.1.0",
-    "versionCode": 33,
-    "version": "2.1.0",
-    "notes": "The biggest update so far: a vault for your resources, round-by-round battles with wounded drones, hero star steps and missions, daily radar and weekly protocols, and Syndicates with a bait boss, AETHER waves and a store."
+    "apkUrl": "https://github.com/jemangr/neuralis-releases/releases/download/v2.2.0/Neuralis-ZeroHour.apk",
+    "releaseUrl": "https://github.com/jemangr/neuralis-releases/releases/tag/v2.2.0",
+    "versionCode": 34,
+    "version": "2.2.0",
+    "notes": "Deep Ops and Field Ops: a doctrine tree, excavation, Commander gear, sealed vaults, drone companions, convoys, base teleport and the arena."
 }
