@@ -1,0 +1,2514 @@
+{
+ "version": "2.3.0",
+ "sourceHash": "3c733adb9dd150d1",
+ "langs": {
+  "en": {
+   "title": "Neuralis: Zero Hour wiki",
+   "intro": "Everything about surviving in Neuralis: Zero Hour, built from the game data of the current version.",
+   "updated": "Game data version 2.3.0",
+   "sections": [
+    {
+     "id": "resources",
+     "title": "Resources",
+     "intro": "Five resources keep the bunker alive. Facilities produce four of them; Quantum Cores (gems) come from rewards, events and the store.",
+     "entries": [
+      {
+       "id": "energy",
+       "title": "Fusion Energy",
+       "body": [
+        "Powers the EMP shield, the reactor and every surface dispatch.",
+        "Produced by: Fusion Generator"
+       ]
+      },
+      {
+       "id": "microchips",
+       "title": "Microchips",
+       "body": [
+        "Electronics for upgrades, research and drones.",
+        "Produced by: Chip Fab"
+       ]
+      },
+      {
+       "id": "titanium",
+       "title": "Titanium Alloy",
+       "body": [
+        "Structural alloy for walls, turrets and new facilities.",
+        "Produced by: Titanium Foundry"
+       ]
+      },
+      {
+       "id": "rations",
+       "title": "Bio-Rations",
+       "body": [
+        "Feeds the survivors and keeps trust up and panic down.",
+        "Produced by: Hydroponics Bay"
+       ]
+      },
+      {
+       "id": "qc",
+       "title": "Quantum Cores",
+       "body": [
+        "Premium currency (gems). Speeds up builds and covers missing resources."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "buildings",
+     "title": "Buildings",
+     "intro": "Eight facilities fill the bunker. The Faraday Core gates every other building: no facility can go above the Core level.",
+     "entries": [
+      {
+       "id": "faraday_core",
+       "title": "Faraday Core",
+       "body": [
+        "Central stealth reactor generating concentric EMP Shield Rings.",
+        "Max level: 15",
+        "Energy drain per minute: 72"
+       ],
+       "table": {
+        "title": "Upgrade costs",
+        "cols": [
+         "Level",
+         "Cost",
+         "Time"
+        ],
+        "rows": [
+         [
+          "1 → 2",
+          "150 Chips · 188 Titanium",
+          "25s"
+         ],
+         [
+          "2 → 3",
+          "283 Chips · 353 Titanium",
+          "1m 6s"
+         ],
+         [
+          "3 → 4",
+          "532 Chips · 664 Titanium",
+          "1m 46s"
+         ],
+         [
+          "4 → 5",
+          "999 Chips · 1,249 Titanium",
+          "2m 52s"
+         ],
+         [
+          "5 → 6",
+          "1,879 Chips · 2,348 Titanium",
+          "4m 39s"
+         ],
+         [
+          "6 → 7",
+          "3,532 Chips · 4,415 Titanium",
+          "7m 32s"
+         ],
+         [
+          "7 → 8",
+          "6,640 Chips · 8,301 Titanium",
+          "12m 12s"
+         ],
+         [
+          "8 → 9",
+          "12,484 Chips · 15,605 Titanium",
+          "19m 46s"
+         ],
+         [
+          "9 → 10",
+          "23,470 Chips · 29,337 Titanium",
+          "32m 1s"
+         ],
+         [
+          "10 → 11",
+          "35,674 Chips · 44,593 Titanium",
+          "42m 54s"
+         ],
+         [
+          "11 → 12",
+          "54,225 Chips · 67,781 Titanium",
+          "57m 30s"
+         ],
+         [
+          "12 → 13",
+          "82,422 Chips · 103,027 Titanium",
+          "1h 17m"
+         ],
+         [
+          "13 → 14",
+          "125,281 Chips · 156,601 Titanium",
+          "1h 43m"
+         ],
+         [
+          "14 → 15",
+          "190,427 Chips · 238,034 Titanium",
+          "2h 18m"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "fusion_generator",
+       "title": "Fusion Generator",
+       "body": [
+        "Produces Energy Cells to power shields and surface dispatches.",
+        "Unlocks at Faraday Core level: 1",
+        "Max level: 15",
+        "Production per minute (level 1 / max level): Fusion Energy 144 / 910.1"
+       ],
+       "table": {
+        "title": "Upgrade costs",
+        "cols": [
+         "Level",
+         "Cost",
+         "Time"
+        ],
+        "rows": [
+         [
+          "1 → 2",
+          "94 Chips · 132 Titanium",
+          "15s"
+         ],
+         [
+          "2 → 3",
+          "177 Chips · 247 Titanium",
+          "39s"
+         ],
+         [
+          "3 → 4",
+          "332 Chips · 465 Titanium",
+          "1m 4s"
+         ],
+         [
+          "4 → 5",
+          "625 Chips · 874 Titanium",
+          "1m 43s"
+         ],
+         [
+          "5 → 6",
+          "1,174 Chips · 1,644 Titanium",
+          "2m 47s"
+         ],
+         [
+          "6 → 7",
+          "2,208 Chips · 3,091 Titanium",
+          "4m 31s"
+         ],
+         [
+          "7 → 8",
+          "4,150 Chips · 5,810 Titanium",
+          "7m 19s"
+         ],
+         [
+          "8 → 9",
+          "7,802 Chips · 10,923 Titanium",
+          "11m 52s"
+         ],
+         [
+          "9 → 10",
+          "14,669 Chips · 20,536 Titanium",
+          "19m 13s"
+         ],
+         [
+          "10 → 11",
+          "22,296 Chips · 31,215 Titanium",
+          "25m 45s"
+         ],
+         [
+          "11 → 12",
+          "33,890 Chips · 47,447 Titanium",
+          "34m 30s"
+         ],
+         [
+          "12 → 13",
+          "51,514 Chips · 72,119 Titanium",
+          "46m 14s"
+         ],
+         [
+          "13 → 14",
+          "78,301 Chips · 109,621 Titanium",
+          "1h 1m"
+         ],
+         [
+          "14 → 15",
+          "119,017 Chips · 166,624 Titanium",
+          "1h 23m"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "silicon_recycler",
+       "title": "Chip Fab",
+       "body": [
+        "Extracts and purifies Microchips from reclaimed electronics.",
+        "Unlocks at Faraday Core level: 1",
+        "Max level: 15",
+        "Production per minute (level 1 / max level): Microchips 84 / 530.9",
+        "Energy drain per minute: 15"
+       ],
+       "table": {
+        "title": "Upgrade costs",
+        "cols": [
+         "Level",
+         "Cost",
+         "Time"
+        ],
+        "rows": [
+         [
+          "1 → 2",
+          "85 Energy · 38 Chips · 113 Titanium",
+          "18s"
+         ],
+         [
+          "2 → 3",
+          "159 Energy · 71 Chips · 212 Titanium",
+          "47s"
+         ],
+         [
+          "3 → 4",
+          "299 Energy · 133 Chips · 399 Titanium",
+          "1m 17s"
+         ],
+         [
+          "4 → 5",
+          "562 Energy · 250 Chips · 750 Titanium",
+          "2m 4s"
+         ],
+         [
+          "5 → 6",
+          "1,057 Energy · 470 Chips · 1,409 Titanium",
+          "3m 21s"
+         ],
+         [
+          "6 → 7",
+          "1,987 Energy · 883 Chips · 2,649 Titanium",
+          "5m 25s"
+         ],
+         [
+          "7 → 8",
+          "3,735 Energy · 1,660 Chips · 4,980 Titanium",
+          "8m 47s"
+         ],
+         [
+          "8 → 9",
+          "7,022 Energy · 3,121 Chips · 9,363 Titanium",
+          "14m 14s"
+         ],
+         [
+          "9 → 10",
+          "13,202 Energy · 5,867 Chips · 17,602 Titanium",
+          "23m 3s"
+         ],
+         [
+          "10 → 11",
+          "20,067 Energy · 8,919 Chips · 26,756 Titanium",
+          "30m 54s"
+         ],
+         [
+          "11 → 12",
+          "30,501 Energy · 13,556 Chips · 40,669 Titanium",
+          "41m 24s"
+         ],
+         [
+          "12 → 13",
+          "46,362 Energy · 20,605 Chips · 61,816 Titanium",
+          "55m 28s"
+         ],
+         [
+          "13 → 14",
+          "70,471 Energy · 31,320 Chips · 93,961 Titanium",
+          "1h 14m"
+         ],
+         [
+          "14 → 15",
+          "107,115 Energy · 47,607 Chips · 142,820 Titanium",
+          "1h 39m"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "titanium_foundry",
+       "title": "Titanium Foundry",
+       "body": [
+        "Smelts structural Titanium Alloy for bunker walls and turrets.",
+        "Unlocks at Faraday Core level: 1",
+        "Max level: 15",
+        "Production per minute (level 1 / max level): Titanium Alloy 96 / 606.7",
+        "Energy drain per minute: 18"
+       ],
+       "table": {
+        "title": "Upgrade costs",
+        "cols": [
+         "Level",
+         "Cost",
+         "Time"
+        ],
+        "rows": [
+         [
+          "1 → 2",
+          "94 Energy · 66 Chips · 75 Titanium",
+          "20s"
+         ],
+         [
+          "2 → 3",
+          "177 Energy · 124 Chips · 141 Titanium",
+          "52s"
+         ],
+         [
+          "3 → 4",
+          "332 Energy · 233 Chips · 266 Titanium",
+          "1m 25s"
+         ],
+         [
+          "4 → 5",
+          "625 Energy · 437 Chips · 500 Titanium",
+          "2m 18s"
+         ],
+         [
+          "5 → 6",
+          "1,174 Energy · 822 Chips · 939 Titanium",
+          "3m 43s"
+         ],
+         [
+          "6 → 7",
+          "2,208 Energy · 1,545 Chips · 1,766 Titanium",
+          "6m 2s"
+         ],
+         [
+          "7 → 8",
+          "4,150 Energy · 2,905 Chips · 3,320 Titanium",
+          "9m 46s"
+         ],
+         [
+          "8 → 9",
+          "7,802 Energy · 5,462 Chips · 6,242 Titanium",
+          "15m 49s"
+         ],
+         [
+          "9 → 10",
+          "14,669 Energy · 10,268 Chips · 11,735 Titanium",
+          "25m 37s"
+         ],
+         [
+          "10 → 11",
+          "22,296 Energy · 15,607 Chips · 17,837 Titanium",
+          "34m 20s"
+         ],
+         [
+          "11 → 12",
+          "33,890 Energy · 23,723 Chips · 27,112 Titanium",
+          "46m"
+         ],
+         [
+          "12 → 13",
+          "51,514 Energy · 36,059 Chips · 41,211 Titanium",
+          "1h 1m"
+         ],
+         [
+          "13 → 14",
+          "78,301 Energy · 54,810 Chips · 62,640 Titanium",
+          "1h 22m"
+         ],
+         [
+          "14 → 15",
+          "119,017 Energy · 83,312 Chips · 95,214 Titanium",
+          "1h 50m"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "hydroponics_bay",
+       "title": "Hydroponics Bay",
+       "body": [
+        "Grows clean Biometric Rations to maintain Trust and lower Panic.",
+        "Unlocks at Faraday Core level: 1",
+        "Max level: 15",
+        "Production per minute (level 1 / max level): Bio-Rations 78 / 493",
+        "Energy drain per minute: 12"
+       ],
+       "table": {
+        "title": "Upgrade costs",
+        "cols": [
+         "Level",
+         "Cost",
+         "Time"
+        ],
+        "rows": [
+         [
+          "1 → 2",
+          "75 Energy · 56 Chips · 103 Titanium",
+          "16s"
+         ],
+         [
+          "2 → 3",
+          "141 Energy · 106 Chips · 194 Titanium",
+          "42s"
+         ],
+         [
+          "3 → 4",
+          "266 Energy · 199 Chips · 365 Titanium",
+          "1m 8s"
+         ],
+         [
+          "4 → 5",
+          "500 Energy · 375 Chips · 687 Titanium",
+          "1m 50s"
+         ],
+         [
+          "5 → 6",
+          "939 Energy · 705 Chips · 1,292 Titanium",
+          "2m 59s"
+         ],
+         [
+          "6 → 7",
+          "1,766 Energy · 1,325 Chips · 2,428 Titanium",
+          "4m 49s"
+         ],
+         [
+          "7 → 8",
+          "3,320 Energy · 2,490 Chips · 4,565 Titanium",
+          "7m 49s"
+         ],
+         [
+          "8 → 9",
+          "6,242 Energy · 4,681 Chips · 8,583 Titanium",
+          "12m 39s"
+         ],
+         [
+          "9 → 10",
+          "11,735 Energy · 8,801 Chips · 16,136 Titanium",
+          "20m 30s"
+         ],
+         [
+          "10 → 11",
+          "17,837 Energy · 13,378 Chips · 24,526 Titanium",
+          "27m 28s"
+         ],
+         [
+          "11 → 12",
+          "27,112 Energy · 20,334 Chips · 37,280 Titanium",
+          "36m 48s"
+         ],
+         [
+          "12 → 13",
+          "41,211 Energy · 30,908 Chips · 56,665 Titanium",
+          "49m 18s"
+         ],
+         [
+          "13 → 14",
+          "62,640 Energy · 46,980 Chips · 86,131 Titanium",
+          "1h 6m"
+         ],
+         [
+          "14 → 15",
+          "95,214 Energy · 71,410 Chips · 130,919 Titanium",
+          "1h 28m"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "printer_lab",
+       "title": "3D Printer",
+       "body": [
+        "Fabricates Cryo-Coolant packs, turret mods, and nano-stimulants.",
+        "Unlocks at Faraday Core level: 1",
+        "Max level: 10",
+        "Production per minute (level 1 / max level): Microchips 12 / 53",
+        "Energy drain per minute: 21"
+       ],
+       "table": {
+        "title": "Upgrade costs",
+        "cols": [
+         "Level",
+         "Cost",
+         "Time"
+        ],
+        "rows": [
+         [
+          "1 → 2",
+          "122 Energy · 113 Chips · 141 Titanium",
+          "25s"
+         ],
+         [
+          "2 → 3",
+          "230 Energy · 212 Chips · 265 Titanium",
+          "1m 6s"
+         ],
+         [
+          "3 → 4",
+          "432 Energy · 399 Chips · 498 Titanium",
+          "1m 46s"
+         ],
+         [
+          "4 → 5",
+          "812 Energy · 750 Chips · 937 Titanium",
+          "2m 52s"
+         ],
+         [
+          "5 → 6",
+          "1,527 Energy · 1,409 Chips · 1,761 Titanium",
+          "4m 39s"
+         ],
+         [
+          "6 → 7",
+          "2,870 Energy · 2,649 Chips · 3,311 Titanium",
+          "7m 32s"
+         ],
+         [
+          "7 → 8",
+          "5,395 Energy · 4,980 Chips · 6,225 Titanium",
+          "12m 12s"
+         ],
+         [
+          "8 → 9",
+          "10,143 Energy · 9,363 Chips · 11,704 Titanium",
+          "19m 46s"
+         ],
+         [
+          "9 → 10",
+          "19,069 Energy · 17,602 Chips · 22,003 Titanium",
+          "32m 1s"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "research_lab",
+       "title": "Research Lab",
+       "body": [
+        "Researches Stealth Crypto, Energy Efficiency, and EMP Ordnance.",
+        "Unlocks at Faraday Core level: 2",
+        "Max level: 10",
+        "Production per minute (level 1 / max level): Microchips 18 / 79.6",
+        "Energy drain per minute: 24"
+       ],
+       "table": {
+        "title": "Upgrade costs",
+        "cols": [
+         "Level",
+         "Cost",
+         "Time"
+        ],
+        "rows": [
+         [
+          "1 → 2",
+          "150 Energy · 169 Chips · 160 Titanium",
+          "30s"
+         ],
+         [
+          "2 → 3",
+          "283 Energy · 318 Chips · 300 Titanium",
+          "1m 19s"
+         ],
+         [
+          "3 → 4",
+          "532 Energy · 598 Chips · 565 Titanium",
+          "2m 8s"
+         ],
+         [
+          "4 → 5",
+          "999 Energy · 1,124 Chips · 1,062 Titanium",
+          "3m 27s"
+         ],
+         [
+          "5 → 6",
+          "1,879 Energy · 2,114 Chips · 1,996 Titanium",
+          "5m 35s"
+         ],
+         [
+          "6 → 7",
+          "3,532 Energy · 3,974 Chips · 3,753 Titanium",
+          "9m 2s"
+         ],
+         [
+          "7 → 8",
+          "6,640 Energy · 7,470 Chips · 7,055 Titanium",
+          "14m 38s"
+         ],
+         [
+          "8 → 9",
+          "12,484 Energy · 14,044 Chips · 13,264 Titanium",
+          "23m 43s"
+         ],
+         [
+          "9 → 10",
+          "23,470 Energy · 26,404 Chips · 24,937 Titanium",
+          "38m 25s"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "drone_hangar",
+       "title": "Drone Hangar",
+       "body": [
+        "Dispatches idle salvage drones while you are offline.",
+        "Unlocks at Faraday Core level: 2",
+        "Max level: 10",
+        "Production per minute (level 1 / max level): Fusion Energy 24 / 106.1 · Microchips 36 / 159.1 · Titanium Alloy 30 / 132.6 · Bio-Rations 12 / 53",
+        "Energy drain per minute: 18"
+       ],
+       "table": {
+        "title": "Upgrade costs",
+        "cols": [
+         "Level",
+         "Cost",
+         "Time"
+        ],
+        "rows": [
+         [
+          "1 → 2",
+          "141 Energy · 160 Chips · 207 Titanium",
+          "28s"
+         ],
+         [
+          "2 → 3",
+          "265 Energy · 300 Chips · 389 Titanium",
+          "1m 13s"
+         ],
+         [
+          "3 → 4",
+          "498 Energy · 565 Chips · 731 Titanium",
+          "1m 59s"
+         ],
+         [
+          "4 → 5",
+          "937 Energy · 1,062 Chips · 1,374 Titanium",
+          "3m 13s"
+         ],
+         [
+          "5 → 6",
+          "1,761 Energy · 1,996 Chips · 2,583 Titanium",
+          "5m 12s"
+         ],
+         [
+          "6 → 7",
+          "3,311 Energy · 3,753 Chips · 4,857 Titanium",
+          "8m 26s"
+         ],
+         [
+          "7 → 8",
+          "6,225 Energy · 7,055 Chips · 9,131 Titanium",
+          "13m 40s"
+         ],
+         [
+          "8 → 9",
+          "11,704 Energy · 13,264 Chips · 17,165 Titanium",
+          "22m 8s"
+         ],
+         [
+          "9 → 10",
+          "22,003 Energy · 24,937 Chips · 32,271 Titanium",
+          "35m 52s"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "heroes",
+     "title": "Heroes",
+     "intro": "Heroes lead squads, run facilities and unlock with shards from outposts, missions and events.",
+     "entries": [
+      {
+       "id": "hero_kael",
+       "title": "Commander Kael Vance",
+       "subtitle": "Cybernetic Assault Spearhead",
+       "image": "Art/Heroes/hero_kael",
+       "body": [
+        "Rarity: SSR · Role: ASSAULT",
+        "Attack 140 · Defense 95 · Production bonus +4%",
+        "Active skill: Orbital Plasma Barrage. Heavy strike dealing 65% DMG to all drones and +12% Gate HP.",
+        "Squad skill: Orbital Strike (+24% Squad ATK)",
+        "Passive: Turret damage +15%",
+        "Passive: Boss damage +20%",
+        "Shards to unlock: 10"
+       ]
+      },
+      {
+       "id": "hero_aria",
+       "title": "Dr. Aria Kestrel",
+       "subtitle": "Chief EMP & Quantum Architect",
+       "image": "Art/Heroes/hero_aria",
+       "body": [
+        "Rarity: SSR · Role: TECH EMP",
+        "Attack 125 · Defense 105 · Production bonus +10%",
+        "Active skill: Quantum EMP Overload. Arc shock dealing 50% DMG & freezing all drones for 3.5s.",
+        "Squad skill: EMP Disrupt (-18% Enemy DEF)",
+        "Passive: Production +18%",
+        "Passive: Turret damage +14%",
+        "Shards to unlock: 10"
+       ]
+      },
+      {
+       "id": "hero_leonidas",
+       "title": "Aegis Leonidas",
+       "subtitle": "Spartan Bastion Juggernaut",
+       "image": "Art/Heroes/hero_leonidas",
+       "body": [
+        "Rarity: SSR · Role: DEFENSE",
+        "Attack 105 · Defense 155 · Production bonus +6%",
+        "Active skill: Spartan Aegis Dome. Restores +24% Gate HP & deals 40% EMP impact.",
+        "Squad skill: Aegis Wall (-28% Casualties)",
+        "Passive: EMP shield +22%",
+        "Passive: Repair speed +16%",
+        "Shards to unlock: 10"
+       ]
+      },
+      {
+       "id": "hero_nyx",
+       "title": "Nyx-7 \"Spectre\"",
+       "subtitle": "Covert Infiltration Assassin",
+       "image": "Art/Heroes/hero_nyx",
+       "body": [
+        "Rarity: SR · Role: STEALTH",
+        "Attack 118 · Defense 78 · Production bonus +5%",
+        "Active skill: Phantom Sabotage. Precision EMP strike dealing 70% DMG to leading targets.",
+        "Squad skill: Shadow Ambush (+30% Crit Burst)",
+        "Passive: Raid loot +20%",
+        "Passive: Turret damage +10%",
+        "Shards to unlock: 10"
+       ]
+      },
+      {
+       "id": "hero_viktor",
+       "title": "Chief Viktor Ironclad",
+       "subtitle": "Grand Forge Overseer",
+       "image": "Art/Heroes/hero_viktor",
+       "body": [
+        "Rarity: SR · Role: ECONOMY",
+        "Attack 88 · Defense 110 · Production bonus +16%",
+        "Active skill: Foundry Overpressure. Superheats turrets, dealing 50% AoE DMG and +30 Tactical Energy.",
+        "Squad skill: Siege Breacher (+32% vs Boss/Forts)",
+        "Passive: Production +22%",
+        "Passive: Repair speed +15%",
+        "Shards to unlock: 10"
+       ]
+      },
+      {
+       "id": "hero_lyra",
+       "title": "Captain Lyra Solis",
+       "subtitle": "Drone Fleet Ace Commander",
+       "image": "Art/Heroes/hero_lyra",
+       "body": [
+        "Rarity: SR · Role: DRONES",
+        "Attack 112 · Defense 92 · Production bonus +8%",
+        "Active skill: Swarm Interceptor Burst. Twin seeker volleys dealing 60% DMG & +25 Tactical Energy.",
+        "Squad skill: Tactical Stabilizer (Mitigates Counter Penalty)",
+        "Passive: Turret damage +12%",
+        "Passive: Boss damage +14%",
+        "Shards to unlock: 10"
+       ]
+      },
+      {
+       "id": "hero_orion",
+       "title": "Unit ORION-9",
+       "subtitle": "Synthetic Bunker Sentinel",
+       "image": "Art/Heroes/hero_orion",
+       "body": [
+        "Rarity: R · Role: GUARDIAN",
+        "Attack 85 · Defense 100 · Production bonus +5%",
+        "Active skill: Sentinel Shield Pulse. Shockwave dealing 45% DMG + restores +14% Gate HP.",
+        "Squad skill: Mach Recon (-18% Travel Time & +16% ATK)",
+        "Passive: EMP shield +12%",
+        "Passive: Turret damage +8%",
+        "Shards to unlock: 10"
+       ]
+      },
+      {
+       "id": "hero_elena",
+       "title": "Medic Elena Ward",
+       "subtitle": "Bio-Tech Regeneration Specialist",
+       "image": "Art/Heroes/hero_elena",
+       "body": [
+        "Rarity: R · Role: BIO-TECH",
+        "Attack 76 · Defense 94 · Production bonus +9%",
+        "Active skill: Bio-Nanite Surge. Nanite repair +20% Gate HP + 35% pulse DMG.",
+        "Squad skill: Field Repair (Heals 35% Casualties)",
+        "Passive: Repair speed +14%",
+        "Passive: Production +10%",
+        "Shards to unlock: 10"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "troops",
+     "title": "Drones",
+     "intro": "Drones are your troops. Each type counters another, and every tier from T1 to T10 costs more and hits harder.",
+     "entries": [
+      {
+       "id": "drone_striker",
+       "title": "Striker Interceptor",
+       "image": "Art/Icons/ico_drone_striker",
+       "body": [
+        "Role: ASSAULT",
+        "Attack 26 · Defense 10 · Loot capacity 18",
+        "Training time: 18s · Cost (T1): 30 Energy · 15 Chips · 25 Titanium",
+        "Strong against: Bulwark Shield Tank"
+       ]
+      },
+      {
+       "id": "drone_bulwark",
+       "title": "Bulwark Shield Tank",
+       "image": "Art/Icons/ico_drone_bulwark",
+       "body": [
+        "Role: DEFENSE",
+        "Attack 12 · Defense 34 · Loot capacity 10",
+        "Training time: 22s · Cost (T1): 25 Energy · 15 Chips · 40 Titanium",
+        "Strong against: Phantom EMP Stealth"
+       ]
+      },
+      {
+       "id": "drone_phantom",
+       "title": "Phantom EMP Stealth",
+       "image": "Art/Icons/ico_drone_phantom",
+       "body": [
+        "Role: STEALTH",
+        "Attack 32 · Defense 14 · Loot capacity 22",
+        "Training time: 25s · Cost (T1): 35 Energy · 35 Chips · 20 Titanium",
+        "Strong against: Striker Interceptor"
+       ]
+      },
+      {
+       "id": "drone_sieger",
+       "title": "Sieger Heavy Breacher",
+       "image": "Art/Icons/ico_drone_sieger",
+       "body": [
+        "Role: CARGO",
+        "Attack 20 · Defense 18 · Loot capacity 55",
+        "Training time: 20s · Cost (T1): 30 Energy · 20 Chips · 35 Titanium"
+       ]
+      },
+      {
+       "id": "tiers",
+       "title": "Training cost per tier",
+       "body": [],
+       "table": {
+        "title": "Training cost per tier",
+        "cols": [
+         "Tier",
+         "Cost multiplier"
+        ],
+        "rows": [
+         [
+          "T1",
+          "×1.00"
+         ],
+         [
+          "T2",
+          "×1.45"
+         ],
+         [
+          "T3",
+          "×2.10"
+         ],
+         [
+          "T4",
+          "×3.05"
+         ],
+         [
+          "T5",
+          "×4.42"
+         ],
+         [
+          "T6",
+          "×6.41"
+         ],
+         [
+          "T7",
+          "×9.29"
+         ],
+         [
+          "T8",
+          "×13.48"
+         ],
+         [
+          "T9",
+          "×19.54"
+         ],
+         [
+          "T10",
+          "×28.33"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "battles",
+     "title": "Battles",
+     "intro": "How a raid on the surface is decided, and what the AETHER outposts guard.",
+     "entries": [
+      {
+       "id": "rules",
+       "title": "Battles",
+       "body": [
+        "Counters: each drone type deals +20% damage to the type it counters, and siege drones deal +35% against fortifications.",
+        "A battle lasts up to 6 rounds. Hits have a 10% critical chance for ×1.5 damage, and damage varies by ±20%.",
+        "Defense reduces damage, up to 75% at most.",
+        "After a battle 80% of the lost drones come back wounded and can be repaired in the Repair Bay (20 slots, +10 per Hangar level), at 25% of the training cost.",
+        "A hero leading the squad adds attack, defense and a squad skill, and cuts losses sharply.",
+        "Every surface battle can be watched as a short replay: the squads deploy, the rounds play out with damage, critical hits, role counters and hero skills, then the result card shows losses and loot. The result is decided before the replay starts."
+       ]
+      },
+      {
+       "id": "outposts",
+       "title": "AETHER outposts",
+       "body": [],
+       "table": {
+        "title": "AETHER outposts",
+        "cols": [
+         "#",
+         "Defense power",
+         "Rewards"
+        ],
+        "rows": [
+         [
+          "AETHER Relay Outpost #1",
+          "340",
+          "220 Energy · 180 Chips · 200 Titanium · 120 Rations · 30 Quantum Cores · 5 Chief Viktor Ironclad"
+         ],
+         [
+          "Cryo Sensor Bunker #2",
+          "520",
+          "340 Energy · 280 Chips · 320 Titanium · 180 Rations · 45 Quantum Cores · 6 Nyx-7 \"Spectre\""
+         ],
+         [
+          "Drone Foundry Depot #3",
+          "720",
+          "480 Energy · 420 Chips · 460 Titanium · 240 Rations · 65 Quantum Cores · 8 Captain Lyra Solis"
+         ],
+         [
+          "Orbital Uplink Fortress #4",
+          "1,350",
+          "680 Energy · 580 Chips · 640 Titanium · 340 Rations · 90 Quantum Cores · 6 Commander Kael Vance"
+         ],
+         [
+          "Plasma Citadel Alpha #5",
+          "2,200",
+          "920 Energy · 780 Chips · 860 Titanium · 460 Rations · 120 Quantum Cores · 8 Dr. Aria Kestrel"
+         ],
+         [
+          "OMEGA AI Core Vault #6",
+          "3,300",
+          "1,300 Energy · 1,100 Chips · 1,200 Titanium · 650 Rations · 180 Quantum Cores · 10 Aegis Leonidas"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "map",
+     "title": "World map",
+     "intro": "The surface around your bunker: resource deposits to gather, AETHER forts to take and other commanders to raid.",
+     "entries": [
+      {
+       "id": "deposits",
+       "title": "Resource deposits",
+       "body": [
+        "10 deposits lie around the bunker: energy crystals, titanium ore, silicon crystals and supply caches, from level 1 to 8. Higher levels appear as the Faraday Core grows (level 8 from Core 14).",
+        "Each deposit holds a fixed load and takes one squad at a time. A squad brings back what is left or what it can carry, whichever is less; carry is the drones' loot capacity ×1.5. Cargo drones carry the most.",
+        "Gathering takes the load over the deposit's rate; gatherer heroes make it faster. Recall a squad and it keeps what it gathered so far.",
+        "An empty deposit leaves the map and a new one appears elsewhere 1 to 4 hours later."
+       ],
+       "table": {
+        "title": "Deposit load and gather rate per level",
+        "cols": [
+         "Level",
+         "Fusion Energy",
+         "Titanium Alloy",
+         "Microchips",
+         "Bio-Rations"
+        ],
+        "rows": [
+         [
+          "1",
+          "1,400 · 2,800 per hour",
+          "1,200 · 2,400 per hour",
+          "900 · 1,800 per hour",
+          "1,200 · 2,400 per hour"
+         ],
+         [
+          "2",
+          "1,950 · 3,640 per hour",
+          "1,650 · 3,120 per hour",
+          "1,250 · 2,340 per hour",
+          "1,650 · 3,120 per hour"
+         ],
+         [
+          "3",
+          "2,650 · 4,732 per hour",
+          "2,300 · 4,056 per hour",
+          "1,700 · 3,042 per hour",
+          "2,300 · 4,056 per hour"
+         ],
+         [
+          "4",
+          "3,700 · 6,152 per hour",
+          "3,150 · 5,273 per hour",
+          "2,350 · 3,955 per hour",
+          "3,150 · 5,273 per hour"
+         ],
+         [
+          "5",
+          "5,100 · 7,997 per hour",
+          "4,350 · 6,855 per hour",
+          "3,250 · 5,141 per hour",
+          "4,350 · 6,855 per hour"
+         ],
+         [
+          "6",
+          "7,000 · 10,396 per hour",
+          "6,000 · 8,911 per hour",
+          "4,500 · 6,683 per hour",
+          "6,000 · 8,911 per hour"
+         ],
+         [
+          "7",
+          "9,650 · 13,515 per hour",
+          "8,300 · 11,584 per hour",
+          "6,200 · 8,688 per hour",
+          "8,300 · 11,584 per hour"
+         ],
+         [
+          "8",
+          "13,350 · 17,570 per hour",
+          "11,450 · 15,060 per hour",
+          "8,600 · 11,295 per hour",
+          "11,450 · 15,060 per hour"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "queues",
+       "title": "March queues",
+       "body": [
+        "You start with 1 march queue. The 2nd opens at VIP 3, the 3rd at Faraday Core 10, the 4th with the Extra March Squad or at VIP 8. Logistics research opens one earlier. Never more than 4."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "events",
+     "title": "Events",
+     "intro": "Survival mini games run as timed events with their own leaderboard, pass and store. Scores are earned, never bought.",
+     "entries": [
+      {
+       "id": "cycle",
+       "title": "Events",
+       "body": [
+        "A new event starts every 14 days and runs for 72 hours. The store stays open 24 more hours.",
+        "You get 5 free tickets a day, plus 1 ticket every 3 hours (up to 8)."
+       ]
+      },
+      {
+       "id": "dark_frequency",
+       "title": "Dark Frequency",
+       "body": [
+        "How to play: Three frequency lanes. AETHER's waves fall to the line: tap the lane when a wave hits it, hold for long waves, swipe for the amber arrows. Hits fill Signal Purity: when full, an EMP pulse clears the screen and doubles the score for 5 s. Misses fill the Whisper: at 100% a survivor is lost. 90 s, 3 survivors. Web: arrow keys or A S D, Q and E swipe."
+       ]
+      },
+      {
+       "id": "satellite_fall",
+       "title": "Satellite Fall",
+       "body": [
+        "How to play: The glider flies on its own: drag up and down to set its height. Thermals over the sand give fuel. Grab burning shards, hold HOOK near a big chunk and drop it at a green beacon. Lightning and drones hit; 3 hits or no fuel ends the flight. Web: arrows or W S, space for the hook."
+       ]
+      },
+      {
+       "id": "vault_zero",
+       "title": "Vault Zero Descent",
+       "body": [
+        "How to play: Pick one of three folders per floor. Every floor costs air and torch; with no torch the folders are face down. Fight guards with the crew's cards (one per turn, then it rests a turn). Every 5 floors a lift: go up with the loot or go deeper. If the crew falls, half the bags are lost. The score counts depth and everything found."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vip",
+     "title": "VIP",
+     "intro": "VIP levels come from VIP points and add permanent comfort bonuses.",
+     "entries": [
+      {
+       "id": "vip_table",
+       "title": "VIP",
+       "body": [],
+       "table": {
+        "title": "VIP",
+        "cols": [
+         "VIP",
+         "Points",
+         "Core efficiency",
+         "Stress reduction",
+         "Storage",
+         "Free daily extractions"
+        ],
+        "rows": [
+         [
+          "1",
+          "100",
+          "+5%",
+          "-4%",
+          "+10%",
+          "0"
+         ],
+         [
+          "2",
+          "300",
+          "+8%",
+          "-7%",
+          "+15%",
+          "0"
+         ],
+         [
+          "3",
+          "600",
+          "+11%",
+          "-10%",
+          "+20%",
+          "0"
+         ],
+         [
+          "4",
+          "1,000",
+          "+14%",
+          "-13%",
+          "+30%",
+          "1"
+         ],
+         [
+          "5",
+          "1,600",
+          "+18%",
+          "-16%",
+          "+40%",
+          "1"
+         ],
+         [
+          "6",
+          "2,400",
+          "+21%",
+          "-19%",
+          "+50%",
+          "1"
+         ],
+         [
+          "7",
+          "3,400",
+          "+24%",
+          "-22%",
+          "+60%",
+          "1"
+         ],
+         [
+          "8",
+          "4,600",
+          "+27%",
+          "-24%",
+          "+70%",
+          "2"
+         ],
+         [
+          "9",
+          "6,000",
+          "+30%",
+          "-26%",
+          "+80%",
+          "2"
+         ],
+         [
+          "10",
+          "7,800",
+          "+32%",
+          "-28%",
+          "+90%",
+          "2"
+         ],
+         [
+          "11",
+          "9,800",
+          "+34%",
+          "-29%",
+          "+95%",
+          "3"
+         ],
+         [
+          "12",
+          "12,000",
+          "+35%",
+          "-30%",
+          "+100%",
+          "3"
+         ]
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "el": {
+   "title": "Wiki του Neuralis: Zero Hour",
+   "intro": "Όλα όσα χρειάζεσαι για να επιβιώσεις στο Neuralis: Zero Hour, από τα δεδομένα της τρέχουσας έκδοσης.",
+   "updated": "Δεδομένα παιχνιδιού, έκδοση 2.3.0",
+   "sections": [
+    {
+     "id": "resources",
+     "title": "Πόροι",
+     "intro": "Πέντε πόροι κρατούν ζωντανό το καταφύγιο. Οι εγκαταστάσεις παράγουν τους τέσσερις· οι Κβαντικοί Πυρήνες (πετράδια) έρχονται από ανταμοιβές, events και το κατάστημα.",
+     "entries": [
+      {
+       "id": "energy",
+       "title": "Ενέργεια Σύντηξης",
+       "body": [
+        "Τροφοδοτεί την ασπίδα EMP, τον αντιδραστήρα και κάθε αποστολή στην επιφάνεια.",
+        "Παράγεται από: Γεννήτρια Σύντηξης"
+       ]
+      },
+      {
+       "id": "microchips",
+       "title": "Μικροτσίπ",
+       "body": [
+        "Ηλεκτρονικά για αναβαθμίσεις, έρευνα και drones.",
+        "Παράγεται από: Ανακύκλωση Τσιπ"
+       ]
+      },
+      {
+       "id": "titanium",
+       "title": "Κράμα Τιτανίου",
+       "body": [
+        "Δομικό κράμα για τοίχους, πυργίσκους και νέες εγκαταστάσεις.",
+        "Παράγεται από: Χυτήριο Τιτανίου"
+       ]
+      },
+      {
+       "id": "rations",
+       "title": "Βιο-Μερίδες",
+       "body": [
+        "Ταΐζει τους επιζώντες και κρατά την πίστη ψηλά και τον πανικό χαμηλά.",
+        "Παράγεται από: Υδροπονία"
+       ]
+      },
+      {
+       "id": "qc",
+       "title": "Κβαντικοί Πυρήνες",
+       "body": [
+        "Premium νόμισμα (πετράδια). Επιταχύνει κατασκευές και καλύπτει πόρους που λείπουν."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "buildings",
+     "title": "Κτίρια",
+     "intro": "Οκτώ εγκαταστάσεις γεμίζουν το καταφύγιο. Ο Πυρήνας Faraday ορίζει το όριο: καμία εγκατάσταση δεν ανεβαίνει πάνω από το επίπεδό του.",
+     "entries": [
+      {
+       "id": "faraday_core",
+       "title": "Πυρήνας Faraday",
+       "body": [
+        "Κεντρικός αντιδραστήρας απόκρυψης που παράγει δακτυλίους EMP.",
+        "Μέγιστο επίπεδο: 15",
+        "Κατανάλωση ενέργειας ανά λεπτό: 72"
+       ],
+       "table": {
+        "title": "Κόστος αναβάθμισης",
+        "cols": [
+         "Επίπεδο",
+         "Κόστος",
+         "Χρόνος"
+        ],
+        "rows": [
+         [
+          "1 → 2",
+          "150 Τσιπ · 188 Τιτάνιο",
+          "25δ"
+         ],
+         [
+          "2 → 3",
+          "283 Τσιπ · 353 Τιτάνιο",
+          "1λ 6δ"
+         ],
+         [
+          "3 → 4",
+          "532 Τσιπ · 664 Τιτάνιο",
+          "1λ 46δ"
+         ],
+         [
+          "4 → 5",
+          "999 Τσιπ · 1.249 Τιτάνιο",
+          "2λ 52δ"
+         ],
+         [
+          "5 → 6",
+          "1.879 Τσιπ · 2.348 Τιτάνιο",
+          "4λ 39δ"
+         ],
+         [
+          "6 → 7",
+          "3.532 Τσιπ · 4.415 Τιτάνιο",
+          "7λ 32δ"
+         ],
+         [
+          "7 → 8",
+          "6.640 Τσιπ · 8.301 Τιτάνιο",
+          "12λ 12δ"
+         ],
+         [
+          "8 → 9",
+          "12.484 Τσιπ · 15.605 Τιτάνιο",
+          "19λ 46δ"
+         ],
+         [
+          "9 → 10",
+          "23.470 Τσιπ · 29.337 Τιτάνιο",
+          "32λ 1δ"
+         ],
+         [
+          "10 → 11",
+          "35.674 Τσιπ · 44.593 Τιτάνιο",
+          "42λ 54δ"
+         ],
+         [
+          "11 → 12",
+          "54.225 Τσιπ · 67.781 Τιτάνιο",
+          "57λ 30δ"
+         ],
+         [
+          "12 → 13",
+          "82.422 Τσιπ · 103.027 Τιτάνιο",
+          "1ώ 17λ"
+         ],
+         [
+          "13 → 14",
+          "125.281 Τσιπ · 156.601 Τιτάνιο",
+          "1ώ 43λ"
+         ],
+         [
+          "14 → 15",
+          "190.427 Τσιπ · 238.034 Τιτάνιο",
+          "2ώ 18λ"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "fusion_generator",
+       "title": "Γεννήτρια Σύντηξης",
+       "body": [
+        "Παράγει Κυψέλες Ενέργειας για τις ασπίδες και τις αποστολές.",
+        "Ξεκλειδώνει στο επίπεδο Πυρήνα Faraday: 1",
+        "Μέγιστο επίπεδο: 15",
+        "Παραγωγή ανά λεπτό (επίπεδο 1 / μέγιστο): Ενέργεια Σύντηξης 144 / 910,1"
+       ],
+       "table": {
+        "title": "Κόστος αναβάθμισης",
+        "cols": [
+         "Επίπεδο",
+         "Κόστος",
+         "Χρόνος"
+        ],
+        "rows": [
+         [
+          "1 → 2",
+          "94 Τσιπ · 132 Τιτάνιο",
+          "15δ"
+         ],
+         [
+          "2 → 3",
+          "177 Τσιπ · 247 Τιτάνιο",
+          "39δ"
+         ],
+         [
+          "3 → 4",
+          "332 Τσιπ · 465 Τιτάνιο",
+          "1λ 4δ"
+         ],
+         [
+          "4 → 5",
+          "625 Τσιπ · 874 Τιτάνιο",
+          "1λ 43δ"
+         ],
+         [
+          "5 → 6",
+          "1.174 Τσιπ · 1.644 Τιτάνιο",
+          "2λ 47δ"
+         ],
+         [
+          "6 → 7",
+          "2.208 Τσιπ · 3.091 Τιτάνιο",
+          "4λ 31δ"
+         ],
+         [
+          "7 → 8",
+          "4.150 Τσιπ · 5.810 Τιτάνιο",
+          "7λ 19δ"
+         ],
+         [
+          "8 → 9",
+          "7.802 Τσιπ · 10.923 Τιτάνιο",
+          "11λ 52δ"
+         ],
+         [
+          "9 → 10",
+          "14.669 Τσιπ · 20.536 Τιτάνιο",
+          "19λ 13δ"
+         ],
+         [
+          "10 → 11",
+          "22.296 Τσιπ · 31.215 Τιτάνιο",
+          "25λ 45δ"
+         ],
+         [
+          "11 → 12",
+          "33.890 Τσιπ · 47.447 Τιτάνιο",
+          "34λ 30δ"
+         ],
+         [
+          "12 → 13",
+          "51.514 Τσιπ · 72.119 Τιτάνιο",
+          "46λ 14δ"
+         ],
+         [
+          "13 → 14",
+          "78.301 Τσιπ · 109.621 Τιτάνιο",
+          "1ώ 1λ"
+         ],
+         [
+          "14 → 15",
+          "119.017 Τσιπ · 166.624 Τιτάνιο",
+          "1ώ 23λ"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "silicon_recycler",
+       "title": "Ανακύκλωση Τσιπ",
+       "body": [
+        "Εξάγει και καθαρίζει Microchips από παλιά ηλεκτρονικά.",
+        "Ξεκλειδώνει στο επίπεδο Πυρήνα Faraday: 1",
+        "Μέγιστο επίπεδο: 15",
+        "Παραγωγή ανά λεπτό (επίπεδο 1 / μέγιστο): Μικροτσίπ 84 / 530,9",
+        "Κατανάλωση ενέργειας ανά λεπτό: 15"
+       ],
+       "table": {
+        "title": "Κόστος αναβάθμισης",
+        "cols": [
+         "Επίπεδο",
+         "Κόστος",
+         "Χρόνος"
+        ],
+        "rows": [
+         [
+          "1 → 2",
+          "85 Ενέργεια · 38 Τσιπ · 113 Τιτάνιο",
+          "18δ"
+         ],
+         [
+          "2 → 3",
+          "159 Ενέργεια · 71 Τσιπ · 212 Τιτάνιο",
+          "47δ"
+         ],
+         [
+          "3 → 4",
+          "299 Ενέργεια · 133 Τσιπ · 399 Τιτάνιο",
+          "1λ 17δ"
+         ],
+         [
+          "4 → 5",
+          "562 Ενέργεια · 250 Τσιπ · 750 Τιτάνιο",
+          "2λ 4δ"
+         ],
+         [
+          "5 → 6",
+          "1.057 Ενέργεια · 470 Τσιπ · 1.409 Τιτάνιο",
+          "3λ 21δ"
+         ],
+         [
+          "6 → 7",
+          "1.987 Ενέργεια · 883 Τσιπ · 2.649 Τιτάνιο",
+          "5λ 25δ"
+         ],
+         [
+          "7 → 8",
+          "3.735 Ενέργεια · 1.660 Τσιπ · 4.980 Τιτάνιο",
+          "8λ 47δ"
+         ],
+         [
+          "8 → 9",
+          "7.022 Ενέργεια · 3.121 Τσιπ · 9.363 Τιτάνιο",
+          "14λ 14δ"
+         ],
+         [
+          "9 → 10",
+          "13.202 Ενέργεια · 5.867 Τσιπ · 17.602 Τιτάνιο",
+          "23λ 3δ"
+         ],
+         [
+          "10 → 11",
+          "20.067 Ενέργεια · 8.919 Τσιπ · 26.756 Τιτάνιο",
+          "30λ 54δ"
+         ],
+         [
+          "11 → 12",
+          "30.501 Ενέργεια · 13.556 Τσιπ · 40.669 Τιτάνιο",
+          "41λ 24δ"
+         ],
+         [
+          "12 → 13",
+          "46.362 Ενέργεια · 20.605 Τσιπ · 61.816 Τιτάνιο",
+          "55λ 28δ"
+         ],
+         [
+          "13 → 14",
+          "70.471 Ενέργεια · 31.320 Τσιπ · 93.961 Τιτάνιο",
+          "1ώ 14λ"
+         ],
+         [
+          "14 → 15",
+          "107.115 Ενέργεια · 47.607 Τσιπ · 142.820 Τιτάνιο",
+          "1ώ 39λ"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "titanium_foundry",
+       "title": "Χυτήριο Τιτανίου",
+       "body": [
+        "Επεξεργάζεται Κράμα Τιτανίου για τοιχώματα και πύργους.",
+        "Ξεκλειδώνει στο επίπεδο Πυρήνα Faraday: 1",
+        "Μέγιστο επίπεδο: 15",
+        "Παραγωγή ανά λεπτό (επίπεδο 1 / μέγιστο): Κράμα Τιτανίου 96 / 606,7",
+        "Κατανάλωση ενέργειας ανά λεπτό: 18"
+       ],
+       "table": {
+        "title": "Κόστος αναβάθμισης",
+        "cols": [
+         "Επίπεδο",
+         "Κόστος",
+         "Χρόνος"
+        ],
+        "rows": [
+         [
+          "1 → 2",
+          "94 Ενέργεια · 66 Τσιπ · 75 Τιτάνιο",
+          "20δ"
+         ],
+         [
+          "2 → 3",
+          "177 Ενέργεια · 124 Τσιπ · 141 Τιτάνιο",
+          "52δ"
+         ],
+         [
+          "3 → 4",
+          "332 Ενέργεια · 233 Τσιπ · 266 Τιτάνιο",
+          "1λ 25δ"
+         ],
+         [
+          "4 → 5",
+          "625 Ενέργεια · 437 Τσιπ · 500 Τιτάνιο",
+          "2λ 18δ"
+         ],
+         [
+          "5 → 6",
+          "1.174 Ενέργεια · 822 Τσιπ · 939 Τιτάνιο",
+          "3λ 43δ"
+         ],
+         [
+          "6 → 7",
+          "2.208 Ενέργεια · 1.545 Τσιπ · 1.766 Τιτάνιο",
+          "6λ 2δ"
+         ],
+         [
+          "7 → 8",
+          "4.150 Ενέργεια · 2.905 Τσιπ · 3.320 Τιτάνιο",
+          "9λ 46δ"
+         ],
+         [
+          "8 → 9",
+          "7.802 Ενέργεια · 5.462 Τσιπ · 6.242 Τιτάνιο",
+          "15λ 49δ"
+         ],
+         [
+          "9 → 10",
+          "14.669 Ενέργεια · 10.268 Τσιπ · 11.735 Τιτάνιο",
+          "25λ 37δ"
+         ],
+         [
+          "10 → 11",
+          "22.296 Ενέργεια · 15.607 Τσιπ · 17.837 Τιτάνιο",
+          "34λ 20δ"
+         ],
+         [
+          "11 → 12",
+          "33.890 Ενέργεια · 23.723 Τσιπ · 27.112 Τιτάνιο",
+          "46λ"
+         ],
+         [
+          "12 → 13",
+          "51.514 Ενέργεια · 36.059 Τσιπ · 41.211 Τιτάνιο",
+          "1ώ 1λ"
+         ],
+         [
+          "13 → 14",
+          "78.301 Ενέργεια · 54.810 Τσιπ · 62.640 Τιτάνιο",
+          "1ώ 22λ"
+         ],
+         [
+          "14 → 15",
+          "119.017 Ενέργεια · 83.312 Τσιπ · 95.214 Τιτάνιο",
+          "1ώ 50λ"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "hydroponics_bay",
+       "title": "Υδροπονία",
+       "body": [
+        "Παράγει Βιομετρικές Μερίδες για Εμπιστοσύνη και μείωση Πανικού.",
+        "Ξεκλειδώνει στο επίπεδο Πυρήνα Faraday: 1",
+        "Μέγιστο επίπεδο: 15",
+        "Παραγωγή ανά λεπτό (επίπεδο 1 / μέγιστο): Βιο-Μερίδες 78 / 493",
+        "Κατανάλωση ενέργειας ανά λεπτό: 12"
+       ],
+       "table": {
+        "title": "Κόστος αναβάθμισης",
+        "cols": [
+         "Επίπεδο",
+         "Κόστος",
+         "Χρόνος"
+        ],
+        "rows": [
+         [
+          "1 → 2",
+          "75 Ενέργεια · 56 Τσιπ · 103 Τιτάνιο",
+          "16δ"
+         ],
+         [
+          "2 → 3",
+          "141 Ενέργεια · 106 Τσιπ · 194 Τιτάνιο",
+          "42δ"
+         ],
+         [
+          "3 → 4",
+          "266 Ενέργεια · 199 Τσιπ · 365 Τιτάνιο",
+          "1λ 8δ"
+         ],
+         [
+          "4 → 5",
+          "500 Ενέργεια · 375 Τσιπ · 687 Τιτάνιο",
+          "1λ 50δ"
+         ],
+         [
+          "5 → 6",
+          "939 Ενέργεια · 705 Τσιπ · 1.292 Τιτάνιο",
+          "2λ 59δ"
+         ],
+         [
+          "6 → 7",
+          "1.766 Ενέργεια · 1.325 Τσιπ · 2.428 Τιτάνιο",
+          "4λ 49δ"
+         ],
+         [
+          "7 → 8",
+          "3.320 Ενέργεια · 2.490 Τσιπ · 4.565 Τιτάνιο",
+          "7λ 49δ"
+         ],
+         [
+          "8 → 9",
+          "6.242 Ενέργεια · 4.681 Τσιπ · 8.583 Τιτάνιο",
+          "12λ 39δ"
+         ],
+         [
+          "9 → 10",
+          "11.735 Ενέργεια · 8.801 Τσιπ · 16.136 Τιτάνιο",
+          "20λ 30δ"
+         ],
+         [
+          "10 → 11",
+          "17.837 Ενέργεια · 13.378 Τσιπ · 24.526 Τιτάνιο",
+          "27λ 28δ"
+         ],
+         [
+          "11 → 12",
+          "27.112 Ενέργεια · 20.334 Τσιπ · 37.280 Τιτάνιο",
+          "36λ 48δ"
+         ],
+         [
+          "12 → 13",
+          "41.211 Ενέργεια · 30.908 Τσιπ · 56.665 Τιτάνιο",
+          "49λ 18δ"
+         ],
+         [
+          "13 → 14",
+          "62.640 Ενέργεια · 46.980 Τσιπ · 86.131 Τιτάνιο",
+          "1ώ 6λ"
+         ],
+         [
+          "14 → 15",
+          "95.214 Ενέργεια · 71.410 Τσιπ · 130.919 Τιτάνιο",
+          "1ώ 28λ"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "printer_lab",
+       "title": "3D Εκτυπωτής",
+       "body": [
+        "Εκτυπώνει ψυκτικά υγρά, αναβαθμίσεις πύργων και διεγερτικά.",
+        "Ξεκλειδώνει στο επίπεδο Πυρήνα Faraday: 1",
+        "Μέγιστο επίπεδο: 10",
+        "Παραγωγή ανά λεπτό (επίπεδο 1 / μέγιστο): Μικροτσίπ 12 / 53",
+        "Κατανάλωση ενέργειας ανά λεπτό: 21"
+       ],
+       "table": {
+        "title": "Κόστος αναβάθμισης",
+        "cols": [
+         "Επίπεδο",
+         "Κόστος",
+         "Χρόνος"
+        ],
+        "rows": [
+         [
+          "1 → 2",
+          "122 Ενέργεια · 113 Τσιπ · 141 Τιτάνιο",
+          "25δ"
+         ],
+         [
+          "2 → 3",
+          "230 Ενέργεια · 212 Τσιπ · 265 Τιτάνιο",
+          "1λ 6δ"
+         ],
+         [
+          "3 → 4",
+          "432 Ενέργεια · 399 Τσιπ · 498 Τιτάνιο",
+          "1λ 46δ"
+         ],
+         [
+          "4 → 5",
+          "812 Ενέργεια · 750 Τσιπ · 937 Τιτάνιο",
+          "2λ 52δ"
+         ],
+         [
+          "5 → 6",
+          "1.527 Ενέργεια · 1.409 Τσιπ · 1.761 Τιτάνιο",
+          "4λ 39δ"
+         ],
+         [
+          "6 → 7",
+          "2.870 Ενέργεια · 2.649 Τσιπ · 3.311 Τιτάνιο",
+          "7λ 32δ"
+         ],
+         [
+          "7 → 8",
+          "5.395 Ενέργεια · 4.980 Τσιπ · 6.225 Τιτάνιο",
+          "12λ 12δ"
+         ],
+         [
+          "8 → 9",
+          "10.143 Ενέργεια · 9.363 Τσιπ · 11.704 Τιτάνιο",
+          "19λ 46δ"
+         ],
+         [
+          "9 → 10",
+          "19.069 Ενέργεια · 17.602 Τσιπ · 22.003 Τιτάνιο",
+          "32λ 1δ"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "research_lab",
+       "title": "Εργαστήριο Έρευνας",
+       "body": [
+        "Ερευνά Κρυπτογράφηση Stealth, Ενέργεια και Όπλα EMP.",
+        "Ξεκλειδώνει στο επίπεδο Πυρήνα Faraday: 2",
+        "Μέγιστο επίπεδο: 10",
+        "Παραγωγή ανά λεπτό (επίπεδο 1 / μέγιστο): Μικροτσίπ 18 / 79,6",
+        "Κατανάλωση ενέργειας ανά λεπτό: 24"
+       ],
+       "table": {
+        "title": "Κόστος αναβάθμισης",
+        "cols": [
+         "Επίπεδο",
+         "Κόστος",
+         "Χρόνος"
+        ],
+        "rows": [
+         [
+          "1 → 2",
+          "150 Ενέργεια · 169 Τσιπ · 160 Τιτάνιο",
+          "30δ"
+         ],
+         [
+          "2 → 3",
+          "283 Ενέργεια · 318 Τσιπ · 300 Τιτάνιο",
+          "1λ 19δ"
+         ],
+         [
+          "3 → 4",
+          "532 Ενέργεια · 598 Τσιπ · 565 Τιτάνιο",
+          "2λ 8δ"
+         ],
+         [
+          "4 → 5",
+          "999 Ενέργεια · 1.124 Τσιπ · 1.062 Τιτάνιο",
+          "3λ 27δ"
+         ],
+         [
+          "5 → 6",
+          "1.879 Ενέργεια · 2.114 Τσιπ · 1.996 Τιτάνιο",
+          "5λ 35δ"
+         ],
+         [
+          "6 → 7",
+          "3.532 Ενέργεια · 3.974 Τσιπ · 3.753 Τιτάνιο",
+          "9λ 2δ"
+         ],
+         [
+          "7 → 8",
+          "6.640 Ενέργεια · 7.470 Τσιπ · 7.055 Τιτάνιο",
+          "14λ 38δ"
+         ],
+         [
+          "8 → 9",
+          "12.484 Ενέργεια · 14.044 Τσιπ · 13.264 Τιτάνιο",
+          "23λ 43δ"
+         ],
+         [
+          "9 → 10",
+          "23.470 Ενέργεια · 26.404 Τσιπ · 24.937 Τιτάνιο",
+          "38λ 25δ"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "drone_hangar",
+       "title": "Υπόστεγο Drones",
+       "body": [
+        "Στέλνει αυτόνομα drones συλλογής όσο είσαι εκτός παιχνιδιού.",
+        "Ξεκλειδώνει στο επίπεδο Πυρήνα Faraday: 2",
+        "Μέγιστο επίπεδο: 10",
+        "Παραγωγή ανά λεπτό (επίπεδο 1 / μέγιστο): Ενέργεια Σύντηξης 24 / 106,1 · Μικροτσίπ 36 / 159,1 · Κράμα Τιτανίου 30 / 132,6 · Βιο-Μερίδες 12 / 53",
+        "Κατανάλωση ενέργειας ανά λεπτό: 18"
+       ],
+       "table": {
+        "title": "Κόστος αναβάθμισης",
+        "cols": [
+         "Επίπεδο",
+         "Κόστος",
+         "Χρόνος"
+        ],
+        "rows": [
+         [
+          "1 → 2",
+          "141 Ενέργεια · 160 Τσιπ · 207 Τιτάνιο",
+          "28δ"
+         ],
+         [
+          "2 → 3",
+          "265 Ενέργεια · 300 Τσιπ · 389 Τιτάνιο",
+          "1λ 13δ"
+         ],
+         [
+          "3 → 4",
+          "498 Ενέργεια · 565 Τσιπ · 731 Τιτάνιο",
+          "1λ 59δ"
+         ],
+         [
+          "4 → 5",
+          "937 Ενέργεια · 1.062 Τσιπ · 1.374 Τιτάνιο",
+          "3λ 13δ"
+         ],
+         [
+          "5 → 6",
+          "1.761 Ενέργεια · 1.996 Τσιπ · 2.583 Τιτάνιο",
+          "5λ 12δ"
+         ],
+         [
+          "6 → 7",
+          "3.311 Ενέργεια · 3.753 Τσιπ · 4.857 Τιτάνιο",
+          "8λ 26δ"
+         ],
+         [
+          "7 → 8",
+          "6.225 Ενέργεια · 7.055 Τσιπ · 9.131 Τιτάνιο",
+          "13λ 40δ"
+         ],
+         [
+          "8 → 9",
+          "11.704 Ενέργεια · 13.264 Τσιπ · 17.165 Τιτάνιο",
+          "22λ 8δ"
+         ],
+         [
+          "9 → 10",
+          "22.003 Ενέργεια · 24.937 Τσιπ · 32.271 Τιτάνιο",
+          "35λ 52δ"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "heroes",
+     "title": "Ήρωες",
+     "intro": "Οι ήρωες οδηγούν ομάδες, διοικούν εγκαταστάσεις και ξεκλειδώνουν με θραύσματα από φυλάκια, αποστολές και events.",
+     "entries": [
+      {
+       "id": "hero_kael",
+       "title": "Διοικητής Kael Vance",
+       "subtitle": "Αιχμή Κυβερνο-Επίθεσης",
+       "image": "Art/Heroes/hero_kael",
+       "body": [
+        "Σπανιότητα: SSR · Ρόλος: ΕΠΙΘΕΣΗ",
+        "Επίθεση 140 · Άμυνα 95 · Μπόνους παραγωγής +4%",
+        "Ενεργή ικανότητα: Τροχιακός Βομβαρδισμός. Ισχυρό χτύπημα 65% ζημιάς σε όλα τα drones και +12% Πύλη.",
+        "Ικανότητα ομάδας: Τροχιακό Χτύπημα (+24% Ισχύς Μάχης)",
+        "Παθητικό: Ζημιά πυργίσκων +15%",
+        "Παθητικό: Ζημιά σε αφεντικό +20%",
+        "Θραύσματα για ξεκλείδωμα: 10"
+       ]
+      },
+      {
+       "id": "hero_aria",
+       "title": "Δρ. Aria Kestrel",
+       "subtitle": "Αρχιτέκτων EMP & Πυρήνα",
+       "image": "Art/Heroes/hero_aria",
+       "body": [
+        "Σπανιότητα: SSR · Ρόλος: TECH EMP",
+        "Επίθεση 125 · Άμυνα 105 · Μπόνους παραγωγής +10%",
+        "Ενεργή ικανότητα: Κβαντικό EMP Overload. Κύμα EMP 50% ζημιάς που παγώνει όλα τα drones για 3.5s.",
+        "Ικανότητα ομάδας: Παλμός EMP (-18% Άμυνα Εχθρού)",
+        "Παθητικό: Παραγωγή +18%",
+        "Παθητικό: Ζημιά πυργίσκων +14%",
+        "Θραύσματα για ξεκλείδωμα: 10"
+       ]
+      },
+      {
+       "id": "hero_leonidas",
+       "title": "Aegis Leonidas",
+       "subtitle": "Σπαρτιάτης Τιτάνας Άμυνας",
+       "image": "Art/Heroes/hero_leonidas",
+       "body": [
+        "Σπανιότητα: SSR · Ρόλος: ΑΜΥΝΑ",
+        "Επίθεση 105 · Άμυνα 155 · Μπόνους παραγωγής +6%",
+        "Ενεργή ικανότητα: Ασπίδα Αιγίδας. Ανακτά +24% Ζωή Πύλης & δίνει 40% EMP ώση.",
+        "Ικανότητα ομάδας: Τείχος Ασπίδας (-28% Απώλειες)",
+        "Παθητικό: Ασπίδα EMP +22%",
+        "Παθητικό: Ταχύτητα επισκευής +16%",
+        "Θραύσματα για ξεκλείδωμα: 10"
+       ]
+      },
+      {
+       "id": "hero_nyx",
+       "title": "Nyx-7 \"Spectre\"",
+       "subtitle": "Μυστική Κυβερνο-Εκτελέστρια",
+       "image": "Art/Heroes/hero_nyx",
+       "body": [
+        "Σπανιότητα: SR · Ρόλος: STEALTH",
+        "Επίθεση 118 · Άμυνα 78 · Μπόνους παραγωγής +5%",
+        "Ενεργή ικανότητα: Δολιοφθορά Φάντασμα. Ακριβές EMP χτύπημα 70% ζημιάς στους προπορευόμενους.",
+        "Ικανότητα ομάδας: Κρίσιμη Ενέδρα (+30% Crit Ζημιά)",
+        "Παθητικό: Λάφυρα επιδρομών +20%",
+        "Παθητικό: Ζημιά πυργίσκων +10%",
+        "Θραύσματα για ξεκλείδωμα: 10"
+       ]
+      },
+      {
+       "id": "hero_viktor",
+       "title": "Αρχιμηχανικός Viktor",
+       "subtitle": "Κυρίαρχος Χυτηρίου & Βάσης",
+       "image": "Art/Heroes/hero_viktor",
+       "body": [
+        "Σπανιότητα: SR · Ρόλος: ΟΙΚΟΝΟΜΙΑ",
+        "Επίθεση 88 · Άμυνα 110 · Μπόνους παραγωγής +16%",
+        "Ενεργή ικανότητα: Υπερπίεση Χυτηρίου. 50% AoE ζημιά πλάσματος και +30 Τακτική Ενέργεια.",
+        "Ικανότητα ομάδας: Κανόνι Πολιορκίας (+32% vs Boss/Οχυρά)",
+        "Παθητικό: Παραγωγή +22%",
+        "Παθητικό: Ταχύτητα επισκευής +15%",
+        "Θραύσματα για ξεκλείδωμα: 10"
+       ]
+      },
+      {
+       "id": "hero_lyra",
+       "title": "Σμηναγός Lyra Solis",
+       "subtitle": "Άσσος Στόλου Drones",
+       "image": "Art/Heroes/hero_lyra",
+       "body": [
+        "Σπανιότητα: SR · Ρόλος: DRONES",
+        "Επίθεση 112 · Άμυνα 92 · Μπόνους παραγωγής +8%",
+        "Ενεργή ικανότητα: Ριπή Σμήνους. Διπλοί πύραυλοι 60% ζημιάς + +25 Τακτική Ενέργεια.",
+        "Ικανότητα ομάδας: Αντι-Counter Δίκτυο (Μειώνει αρνητικά Counters)",
+        "Παθητικό: Ζημιά πυργίσκων +12%",
+        "Παθητικό: Ζημιά σε αφεντικό +14%",
+        "Θραύσματα για ξεκλείδωμα: 10"
+       ]
+      },
+      {
+       "id": "hero_orion",
+       "title": "Μονάδα ORION-9",
+       "subtitle": "Συνθετικός Φρουρός Πύλης",
+       "image": "Art/Heroes/hero_orion",
+       "body": [
+        "Σπανιότητα: R · Ρόλος: ΦΡΟΥΡΟΣ",
+        "Επίθεση 85 · Άμυνα 100 · Μπόνους παραγωγής +5%",
+        "Ενεργή ικανότητα: Παλμός Φρουρού. Ωστικό κύμα 45% ζημιάς + ανάκτηση +14% Ζωής Πύλης.",
+        "Ικανότητα ομάδας: Υπερηχητική Πορεία (-18% Χρόνος Πορείας & +16% ATK)",
+        "Παθητικό: Ασπίδα EMP +12%",
+        "Παθητικό: Ζημιά πυργίσκων +8%",
+        "Θραύσματα για ξεκλείδωμα: 10"
+       ]
+      },
+      {
+       "id": "hero_elena",
+       "title": "Ιατρός Elena Ward",
+       "subtitle": "Ειδικός Βιο-Ανάπλασης",
+       "image": "Art/Heroes/hero_elena",
+       "body": [
+        "Σπανιότητα: R · Ρόλος: BIO-TECH",
+        "Επίθεση 76 · Άμυνα 94 · Μπόνους παραγωγής +9%",
+        "Ενεργή ικανότητα: Κύμα Βιο-Νανιτών. Επισκευάζει +20% Πύλη + 35% παλμική ζημιά.",
+        "Ικανότητα ομάδας: Επείγουσα Επισκευή (Θεραπεύει 35% Απώλειες)",
+        "Παθητικό: Ταχύτητα επισκευής +14%",
+        "Παθητικό: Παραγωγή +10%",
+        "Θραύσματα για ξεκλείδωμα: 10"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "troops",
+     "title": "Drones",
+     "intro": "Τα drones είναι ο στρατός σου. Κάθε τύπος υπερισχύει ενός άλλου, και κάθε βαθμίδα από T1 έως T10 κοστίζει περισσότερο και χτυπά δυνατότερα.",
+     "entries": [
+      {
+       "id": "drone_striker",
+       "title": "Striker Αναχαιτιστής",
+       "image": "Art/Icons/ico_drone_striker",
+       "body": [
+        "Ρόλος: ΕΠΙΘΕΣΗ",
+        "Επίθεση 26 · Άμυνα 10 · Χωρητικότητα λαφύρων 18",
+        "Χρόνος εκπαίδευσης: 18δ · Κόστος (T1): 30 Ενέργεια · 15 Τσιπ · 25 Τιτάνιο",
+        "Υπερισχύει του: Bulwark Τανκ Ασπίδας"
+       ]
+      },
+      {
+       "id": "drone_bulwark",
+       "title": "Bulwark Τανκ Ασπίδας",
+       "image": "Art/Icons/ico_drone_bulwark",
+       "body": [
+        "Ρόλος: ΑΜΥΝΑ",
+        "Επίθεση 12 · Άμυνα 34 · Χωρητικότητα λαφύρων 10",
+        "Χρόνος εκπαίδευσης: 22δ · Κόστος (T1): 25 Ενέργεια · 15 Τσιπ · 40 Τιτάνιο",
+        "Υπερισχύει του: Phantom Stealth EMP"
+       ]
+      },
+      {
+       "id": "drone_phantom",
+       "title": "Phantom Stealth EMP",
+       "image": "Art/Icons/ico_drone_phantom",
+       "body": [
+        "Ρόλος: STEALTH",
+        "Επίθεση 32 · Άμυνα 14 · Χωρητικότητα λαφύρων 22",
+        "Χρόνος εκπαίδευσης: 25δ · Κόστος (T1): 35 Ενέργεια · 35 Τσιπ · 20 Τιτάνιο",
+        "Υπερισχύει του: Striker Αναχαιτιστής"
+       ]
+      },
+      {
+       "id": "drone_sieger",
+       "title": "Sieger Βαρύ Μεταγωγικό",
+       "image": "Art/Icons/ico_drone_sieger",
+       "body": [
+        "Ρόλος: ΜΕΤΑΦΟΡΑ",
+        "Επίθεση 20 · Άμυνα 18 · Χωρητικότητα λαφύρων 55",
+        "Χρόνος εκπαίδευσης: 20δ · Κόστος (T1): 30 Ενέργεια · 20 Τσιπ · 35 Τιτάνιο"
+       ]
+      },
+      {
+       "id": "tiers",
+       "title": "Κόστος εκπαίδευσης ανά βαθμίδα",
+       "body": [],
+       "table": {
+        "title": "Κόστος εκπαίδευσης ανά βαθμίδα",
+        "cols": [
+         "Βαθμίδα",
+         "Πολλαπλασιαστής κόστους"
+        ],
+        "rows": [
+         [
+          "T1",
+          "×1,00"
+         ],
+         [
+          "T2",
+          "×1,45"
+         ],
+         [
+          "T3",
+          "×2,10"
+         ],
+         [
+          "T4",
+          "×3,05"
+         ],
+         [
+          "T5",
+          "×4,42"
+         ],
+         [
+          "T6",
+          "×6,41"
+         ],
+         [
+          "T7",
+          "×9,29"
+         ],
+         [
+          "T8",
+          "×13,48"
+         ],
+         [
+          "T9",
+          "×19,54"
+         ],
+         [
+          "T10",
+          "×28,33"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "battles",
+     "title": "Μάχες",
+     "intro": "Πώς κρίνεται μια επίθεση στην επιφάνεια και τι φυλάνε τα φυλάκια της AETHER.",
+     "entries": [
+      {
+       "id": "rules",
+       "title": "Μάχες",
+       "body": [
+        "Υπεροχή: κάθε τύπος drone κάνει +20% ζημιά στον τύπο που υπερισχύει, και τα drones πολιορκίας κάνουν +35% σε οχυρά.",
+        "Μια μάχη κρατά έως 6 γύρους. Κάθε χτύπημα έχει 10% πιθανότητα κρίσιμου για ×1,5 ζημιά, και η ζημιά κυμαίνεται ±20%.",
+        "Η άμυνα μειώνει τη ζημιά, έως 75% το πολύ.",
+        "Μετά τη μάχη το 80% των drones που χάθηκαν γυρίζει τραυματισμένο και επισκευάζεται στο Νανο-Συνεργείο (20 θέσεις, +10 ανά επίπεδο Υπόστεγου), με 25% του κόστους εκπαίδευσης.",
+        "Ένας ήρωας επικεφαλής δίνει επίθεση, άμυνα και ικανότητα ομάδας, και μειώνει πολύ τις απώλειες.",
+        "Κάθε μάχη στην επιφάνεια μπορείς να τη δεις ως σύντομη επανάληψη: οι ομάδες αναπτύσσονται, οι γύροι παίζονται με ζημιά, κρίσιμα χτυπήματα, υπεροχή ρόλων και ικανότητες ηρώων, και στο τέλος η κάρτα αποτελέσματος δείχνει απώλειες και λάφυρα. Το αποτέλεσμα κρίνεται πριν ξεκινήσει η επανάληψη."
+       ]
+      },
+      {
+       "id": "outposts",
+       "title": "Φυλάκια της AETHER",
+       "body": [],
+       "table": {
+        "title": "Φυλάκια της AETHER",
+        "cols": [
+         "#",
+         "Αμυντική ισχύς",
+         "Ανταμοιβές"
+        ],
+        "rows": [
+         [
+          "Φυλάκιο Αναμετάδοσης AETHER #1",
+          "340",
+          "220 Ενέργεια · 180 Τσιπ · 200 Τιτάνιο · 120 Μερίδες · 30 Κβαντικοί Πυρήνες · 5 Αρχιμηχανικός Viktor"
+         ],
+         [
+          "Κρυο-Αισθητήρας AETHER #2",
+          "520",
+          "340 Ενέργεια · 280 Τσιπ · 320 Τιτάνιο · 180 Μερίδες · 45 Κβαντικοί Πυρήνες · 6 Nyx-7 \"Spectre\""
+         ],
+         [
+          "Αποθήκη Κατασκευής Drones #3",
+          "720",
+          "480 Ενέργεια · 420 Τσιπ · 460 Τιτάνιο · 240 Μερίδες · 65 Κβαντικοί Πυρήνες · 8 Σμηναγός Lyra Solis"
+         ],
+         [
+          "Τροχιακό Οχυρό Ζεύξης #4",
+          "1.350",
+          "680 Ενέργεια · 580 Τσιπ · 640 Τιτάνιο · 340 Μερίδες · 90 Κβαντικοί Πυρήνες · 6 Διοικητής Kael Vance"
+         ],
+         [
+          "Ακρόπολη Πλάσματος Άλφα #5",
+          "2.200",
+          "920 Ενέργεια · 780 Τσιπ · 860 Τιτάνιο · 460 Μερίδες · 120 Κβαντικοί Πυρήνες · 8 Δρ. Aria Kestrel"
+         ],
+         [
+          "Θησαυροφυλάκιο OMEGA AI #6",
+          "3.300",
+          "1.300 Ενέργεια · 1.100 Τσιπ · 1.200 Τιτάνιο · 650 Μερίδες · 180 Κβαντικοί Πυρήνες · 10 Aegis Leonidas"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "map",
+     "title": "Χάρτης κόσμου",
+     "intro": "Η επιφάνεια γύρω από το καταφύγιό σου: κοιτάσματα για συλλογή, οχυρά της AETHER για κατάληψη και άλλοι διοικητές για επιδρομή.",
+     "entries": [
+      {
+       "id": "deposits",
+       "title": "Κοιτάσματα πόρων",
+       "body": [
+        "Γύρω από το καταφύγιο υπάρχουν 10 κοιτάσματα: κρύσταλλοι ενέργειας, κοιτάσματα τιτανίου, κρύσταλλοι πυριτίου και κρύπτες εφοδίων, από επίπεδο 1 έως 8. Τα υψηλότερα επίπεδα εμφανίζονται όσο μεγαλώνει ο Πυρήνας Faraday (επίπεδο 8 από τον Πυρήνα 14).",
+        "Κάθε κοίτασμα έχει συγκεκριμένο φορτίο και δέχεται μία ομάδα τη φορά. Η ομάδα φέρνει πίσω ό,τι απομένει ή ό,τι μπορεί να κουβαλήσει, όποιο είναι μικρότερο· το φορτίο της είναι η χωρητικότητα λαφύρων των drones ×1,5. Τα drones μεταφοράς κουβαλούν τα περισσότερα.",
+        "Η συλλογή διαρκεί όσο χρειάζεται για το φορτίο με τον ρυθμό του κοιτάσματος· οι ήρωες συλλογής την επιταχύνουν. Αν ανακαλέσεις την ομάδα, κρατά ό,τι μάζεψε ως εκείνη τη στιγμή.",
+        "Ένα άδειο κοίτασμα φεύγει από τον χάρτη και άλλο εμφανίζεται αλλού σε 1 έως 4 ώρες."
+       ],
+       "table": {
+        "title": "Φορτίο κοιτάσματος και ρυθμός συλλογής ανά επίπεδο",
+        "cols": [
+         "Επίπεδο",
+         "Ενέργεια Σύντηξης",
+         "Κράμα Τιτανίου",
+         "Μικροτσίπ",
+         "Βιο-Μερίδες"
+        ],
+        "rows": [
+         [
+          "1",
+          "1.400 · 2.800 την ώρα",
+          "1.200 · 2.400 την ώρα",
+          "900 · 1.800 την ώρα",
+          "1.200 · 2.400 την ώρα"
+         ],
+         [
+          "2",
+          "1.950 · 3.640 την ώρα",
+          "1.650 · 3.120 την ώρα",
+          "1.250 · 2.340 την ώρα",
+          "1.650 · 3.120 την ώρα"
+         ],
+         [
+          "3",
+          "2.650 · 4.732 την ώρα",
+          "2.300 · 4.056 την ώρα",
+          "1.700 · 3.042 την ώρα",
+          "2.300 · 4.056 την ώρα"
+         ],
+         [
+          "4",
+          "3.700 · 6.152 την ώρα",
+          "3.150 · 5.273 την ώρα",
+          "2.350 · 3.955 την ώρα",
+          "3.150 · 5.273 την ώρα"
+         ],
+         [
+          "5",
+          "5.100 · 7.997 την ώρα",
+          "4.350 · 6.855 την ώρα",
+          "3.250 · 5.141 την ώρα",
+          "4.350 · 6.855 την ώρα"
+         ],
+         [
+          "6",
+          "7.000 · 10.396 την ώρα",
+          "6.000 · 8.911 την ώρα",
+          "4.500 · 6.683 την ώρα",
+          "6.000 · 8.911 την ώρα"
+         ],
+         [
+          "7",
+          "9.650 · 13.515 την ώρα",
+          "8.300 · 11.584 την ώρα",
+          "6.200 · 8.688 την ώρα",
+          "8.300 · 11.584 την ώρα"
+         ],
+         [
+          "8",
+          "13.350 · 17.570 την ώρα",
+          "11.450 · 15.060 την ώρα",
+          "8.600 · 11.295 την ώρα",
+          "11.450 · 15.060 την ώρα"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "queues",
+       "title": "Ουρές πορείας",
+       "body": [
+        "Ξεκινάς με 1 ουρά πορείας. Η 2η ανοίγει στο VIP 3, η 3η στον Πυρήνα Faraday 10, η 4η με την Επιπλέον Ομάδα Πορείας ή στο VIP 8. Η έρευνα Logistics ανοίγει μία νωρίτερα. Ποτέ περισσότερες από 4."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "events",
+     "title": "Events",
+     "intro": "Τα mini games επιβίωσης τρέχουν ως events με δική τους κατάταξη, πάσο και κατάστημα. Το σκορ κερδίζεται, δεν αγοράζεται.",
+     "entries": [
+      {
+       "id": "cycle",
+       "title": "Events",
+       "body": [
+        "Νέο event ξεκινά κάθε 14 μέρες και κρατά 72 ώρες. Το κατάστημα μένει ανοιχτό 24 ώρες ακόμα.",
+        "Παίρνεις 5 δωρεάν εισιτήρια τη μέρα, και 1 εισιτήριο κάθε 3 ώρες (έως 8)."
+       ]
+      },
+      {
+       "id": "dark_frequency",
+       "title": "Σκοτεινή Συχνότητα",
+       "body": [
+        "Πώς παίζεται: Τρεις λωρίδες συχνότητας. Τα κύματα του AETHER κατεβαίνουν στη γραμμή: πάτα τη λωρίδα όταν το κύμα φτάσει στη γραμμή, κράτα για τα μακριά κύματα, σύρε για τα κεχριμπαρί βέλη. Τα σωστά χτυπήματα γεμίζουν την Καθαρότητα Σήματος: όταν γεμίσει, ένας παλμός EMP καθαρίζει την οθόνη και διπλασιάζει το σκορ για 5 δευτ. Τα χαμένα γεμίζουν τον Ψίθυρο: στο 100% χάνεται ένας επιζών. 90 δευτ., 3 επιζώντες. Web: βελάκια ή A S D, Q και E για σύρσιμο."
+       ]
+      },
+      {
+       "id": "satellite_fall",
+       "title": "Πτώση του Δορυφόρου",
+       "body": [
+        "Πώς παίζεται: Το ανεμόπτερο πετάει μόνο του: σύρε πάνω-κάτω για το ύψος. Τα θερμικά πάνω από την άμμο δίνουν καύσιμο. Πιάσε τα φλεγόμενα θραύσματα, κράτα ΓΑΝΤΖΟ κοντά σε μεγάλο κομμάτι και άφησέ το σε πράσινο φάρο. Κεραυνοί και drones χτυπούν· 3 χτυπήματα ή άδειο ρεζερβουάρ τελειώνουν την πτήση. Web: βελάκια ή W S, space για τον γάντζο."
+       ]
+      },
+      {
+       "id": "vault_zero",
+       "title": "Κατάβαση στο Vault Zero",
+       "body": [
+        "Πώς παίζεται: Σε κάθε όροφο διαλέγεις έναν από τρεις φακέλους. Κάθε όροφος κοστίζει αέρα και φακό· χωρίς φακό οι φάκελοι είναι ανάποδα. Στις μάχες παίζεις τις κάρτες της ομάδας (μία τον γύρο, μετά ξεκουράζεται έναν γύρο). Κάθε 5 ορόφους, ανελκυστήρας: ανεβαίνεις με τα λάφυρα ή πας πιο βαθιά. Αν πέσει η ομάδα, χάνεις τα μισά λάφυρα. Το σκορ μετράει βάθος και ό,τι βρήκες."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vip",
+     "title": "VIP",
+     "intro": "Τα επίπεδα VIP έρχονται από πόντους VIP και δίνουν μόνιμα μπόνους.",
+     "entries": [
+      {
+       "id": "vip_table",
+       "title": "VIP",
+       "body": [],
+       "table": {
+        "title": "VIP",
+        "cols": [
+         "VIP",
+         "Πόντοι",
+         "Απόδοση Πυρήνα",
+         "Μείωση πίεσης",
+         "Αποθήκη",
+         "Δωρεάν ημερήσιες εξορύξεις"
+        ],
+        "rows": [
+         [
+          "1",
+          "100",
+          "+5%",
+          "-4%",
+          "+10%",
+          "0"
+         ],
+         [
+          "2",
+          "300",
+          "+8%",
+          "-7%",
+          "+15%",
+          "0"
+         ],
+         [
+          "3",
+          "600",
+          "+11%",
+          "-10%",
+          "+20%",
+          "0"
+         ],
+         [
+          "4",
+          "1.000",
+          "+14%",
+          "-13%",
+          "+30%",
+          "1"
+         ],
+         [
+          "5",
+          "1.600",
+          "+18%",
+          "-16%",
+          "+40%",
+          "1"
+         ],
+         [
+          "6",
+          "2.400",
+          "+21%",
+          "-19%",
+          "+50%",
+          "1"
+         ],
+         [
+          "7",
+          "3.400",
+          "+24%",
+          "-22%",
+          "+60%",
+          "1"
+         ],
+         [
+          "8",
+          "4.600",
+          "+27%",
+          "-24%",
+          "+70%",
+          "2"
+         ],
+         [
+          "9",
+          "6.000",
+          "+30%",
+          "-26%",
+          "+80%",
+          "2"
+         ],
+         [
+          "10",
+          "7.800",
+          "+32%",
+          "-28%",
+          "+90%",
+          "2"
+         ],
+         [
+          "11",
+          "9.800",
+          "+34%",
+          "-29%",
+          "+95%",
+          "3"
+         ],
+         [
+          "12",
+          "12.000",
+          "+35%",
+          "-30%",
+          "+100%",
+          "3"
+         ]
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
