@@ -14,7 +14,7 @@ A free sci-fi survival-strategy game for Android and the browser.</p>
 <p align="center">
   <a href="https://github.com/jemangr/neuralis-releases/releases/latest"><img src="https://img.shields.io/github/v/release/jemangr/neuralis-releases?style=flat-square&label=latest&color=7C4DFF" alt="Latest version" /></a>
   <img src="https://img.shields.io/badge/price-free-2ea44f?style=flat-square" alt="Free" />
-  <img src="https://img.shields.io/badge/languages-English%20%7C%20Greek-blue?style=flat-square" alt="English and Greek" />
+  <img src="https://img.shields.io/badge/languages-10-blue?style=flat-square" alt="10 languages" />
   <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+" />
 </p>
 
@@ -29,7 +29,9 @@ You are their commander. Build, research, defend and strike back.
 - **Build your bunker** – grow 8 facilities in a living 3D cavern, from the Faraday Core to the Drone Hangar, and watch your engineers and repair bots at work.
 - **Stay hidden** – balance the EMP shield, reactor heat, trust and panic while AETHER scans for you.
 - **Defend the gate** – *Drone Swarm Intercept*: place and merge turrets to hold the perimeter for 60 seconds. Your first battle is guided step by step.
-- **Lead heroes and drones** – recruit 8 heroes with combat skills and send drone squads (T1–T10) across a 3D surface map: outposts, rival bunkers, resource nodes and a boss.
+- **Lead heroes and drones** – recruit 8 heroes with combat skills and send drone squads (T1–T10) across a 3D surface map: outposts, rival bunkers, resource deposits and a boss.
+- **Farm the surface** – crystal seams, titanium ore and supply caches from Lv1 to Lv8 appear around your bunker. Each one runs dry trip by trip, then a new one appears elsewhere. Run up to 4 squads at once.
+- **Watch every battle** – an animated battle replay shows your squad fight round by round, with critical hits, the role-counter bonus and your hero's skill, then a result card with a tip for next time.
 - **Smarter economy** – a vault keeps part of your stock safe from raiders, sealed supply packs grow with your Core, and boosts never overwrite a stronger one.
 - **Real battles** – a role triangle (Striker > Bulwark > Phantom > Striker), round-by-round fights with a full report, and wounded drones you can repair instead of losing.
 - **Grow your heroes** – earn stars step by step, put a hero in command of a building, and send idle heroes on missions.
@@ -40,21 +42,28 @@ You are their commander. Build, research, defend and strike back.
 - **Mini-game events** – rotating events with three arcade games (Dark Frequency, Satellite Fall and Vault Zero), each with its own event pass and store.
 - **Play together** – join a Syndicate: help each other build, donate to tech, summon a boss with bait, hold the line against AETHER waves twice a day, and spend points in the Syndicate store.
 - **Your progress, everywhere** – automatic cloud save and a recovery code to move to a new phone. No sign-in required.
-- **English and Greek** – the game starts in your device's language.
+- **A built-in Field Manual** – a wiki for every building, hero and system, in the game and on the website.
+- **10 languages** – English, Greek, German, French, Spanish, Brazilian Portuguese, Italian, Turkish, Polish and Russian. The game starts in your device's language.
 
 ## Screenshots
 
 <p align="center">
-  <img src="previews/v221_heroes_en.jpg" width="200" alt="Heroes" />
-  <img src="previews/v221_recruitment_en.jpg" width="200" alt="Hero recruitment" />
-  <img src="previews/v221_map_en.jpg" width="200" alt="Surface map" />
-  <img src="previews/v221_dispatch_en.jpg" width="200" alt="Squad dispatch" />
+  <img src="previews/v230_map_deposits_en.jpg" width="200" alt="Surface map with resource deposits" />
+  <img src="previews/v230_deposit_card_en.jpg" width="200" alt="A crystal seam selected, with its load and gather rate" />
+  <img src="previews/v230_gathering_en.jpg" width="200" alt="A squad gathering, with its progress bar" />
+  <img src="previews/v230_crystal_seam_en.jpg" width="200" alt="An energy crystal seam up close" />
 </p>
 <p align="center">
+  <img src="previews/v230_replay_hero_en.jpg" width="200" alt="Battle replay: a hero's skill fires" />
+  <img src="previews/v230_replay_crit_en.jpg" width="200" alt="Battle replay: damage numbers and a critical hit" />
+  <img src="previews/v230_replay_result_en.jpg" width="200" alt="Battle replay: the result card" />
+  <img src="previews/v230_map_deposits_el.jpg" width="200" alt="Surface map in Greek" />
+</p>
+<p align="center">
+  <img src="previews/v221_heroes_en.jpg" width="200" alt="Heroes" />
+  <img src="previews/v221_recruitment_en.jpg" width="200" alt="Hero recruitment" />
   <img src="previews/v221_battle_en.jpg" width="200" alt="Drone Swarm Intercept battle" />
   <img src="previews/v221_lab_en.jpg" width="200" alt="Research lab" />
-  <img src="previews/v221_heroes_el.jpg" width="200" alt="Fully translated in Greek" />
-  <img src="previews/v221_map_el.jpg" width="200" alt="Surface map in Greek" />
 </p>
 
 ## Get the game

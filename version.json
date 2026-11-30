@@ -1,7 +1,7 @@
 {
-    "apkUrl": "https://github.com/jemangr/neuralis-releases/releases/download/v2.2.1/Neuralis-ZeroHour.apk",
-    "releaseUrl": "https://github.com/jemangr/neuralis-releases/releases/tag/v2.2.1",
-    "versionCode": 35,
-    "version": "2.2.1",
-    "notes": "A fresh new look for the command, heroes, recruitment, map, dispatch, battle and lab screens, plus mini-game events."
+    "apkUrl": "https://github.com/jemangr/neuralis-releases/releases/download/v2.3.0/Neuralis-ZeroHour.apk",
+    "releaseUrl": "https://github.com/jemangr/neuralis-releases/releases/tag/v2.3.0",
+    "versionCode": 36,
+    "version": "2.3.0",
+    "notes": "Resource deposits Lv1-8 on the world map, up to 4 march queues, and an animated battle replay after every fight."
 }
