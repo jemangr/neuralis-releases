@@ -14,7 +14,7 @@ A free sci-fi survival-strategy game for Android and the browser.</p>
 <p align="center">
   <a href="https://github.com/jemangr/neuralis-releases/releases/latest"><img src="https://img.shields.io/github/v/release/jemangr/neuralis-releases?style=flat-square&label=latest&color=7C4DFF" alt="Latest version" /></a>
   <img src="https://img.shields.io/badge/price-free-2ea44f?style=flat-square" alt="Free" />
-  <img src="https://img.shields.io/badge/languages-10-blue?style=flat-square" alt="10 languages" />
+  <img src="https://img.shields.io/badge/languages-14-blue?style=flat-square" alt="14 languages" />
   <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+" />
 </p>
 
@@ -26,44 +26,43 @@ You are their commander. Build, research, defend and strike back.
 
 ## Features
 
-- **Build your bunker** – grow 8 facilities in a living 3D cavern, from the Faraday Core to the Drone Hangar, and watch your engineers and repair bots at work.
-- **Stay hidden** – balance the EMP shield, reactor heat, trust and panic while AETHER scans for you.
-- **Defend the gate** – *Drone Swarm Intercept*: place and merge turrets to hold the perimeter for 60 seconds. Your first battle is guided step by step.
-- **Lead heroes and drones** – recruit 8 heroes with combat skills and send drone squads (T1–T10) across a 3D surface map: outposts, rival bunkers, resource deposits and a boss.
-- **Farm the surface** – crystal seams, titanium ore and supply caches from Lv1 to Lv8 appear around your bunker. Each one runs dry trip by trip, then a new one appears elsewhere. Run up to 4 squads at once.
-- **Watch every battle** – an animated battle replay shows your squad fight round by round, with critical hits, the role-counter bonus and your hero's skill, then a result card with a tip for next time.
-- **Smarter economy** – a vault keeps part of your stock safe from raiders, sealed supply packs grow with your Core, and boosts never overwrite a stronger one.
-- **Real battles** – a role triangle (Striker > Bulwark > Phantom > Striker), round-by-round fights with a full report, and wounded drones you can repair instead of losing.
-- **Grow your heroes** – earn stars step by step, put a hero in command of a building, and send idle heroes on missions.
-- **Something every day** – radar scans, weekly protocols, a 4-hour reward cycle, an offline scout chest and a login streak.
-- **Go deeper** – unlock a doctrine tree, dig layer by layer for rare components, craft Commander gear and break into sealed vaults with a daily key, then try their hard mode.
-- **Field operations** – raise drone companions and fuse them into stronger ranks, run supply convoys, move your base across the map and climb the arena ladder every week.
-- **A fresh new look** – redesigned command, heroes, recruitment, surface map, squad dispatch, battle and research lab screens.
-- **Mini-game events** – rotating events with three arcade games (Dark Frequency, Satellite Fall and Vault Zero), each with its own event pass and store.
-- **Play together** – join a Syndicate: help each other build, donate to tech, summon a boss with bait, hold the line against AETHER waves twice a day, and spend points in the Syndicate store.
+- **Start at Zero Hour** – your first minutes are a three-level survival battle at the bunker gate: build turrets, merge them against the swarm and bring down an AETHER Colossus with your commander's skill.
+- **Build your bunker** – grow 13 facilities up to level 20 in a living 3D cavern. Every building changes its look at levels 1, 5, 10, 15 and 20.
+- **Stay hidden, stay alive** – balance the EMP shield, reactor heat, trust and panic while AETHER scans for you.
+- **Your commander, your face** – pick a public name and one of 12 portraits or upload your own photo, then show it off in one of five frames.
+- **Fight real players** – attack other commanders' defences in the Arena, take revenge, and climb a weekly league from Bronze to Diamond. Every fight plays out as an animated battle replay.
+- **A Syndicate that holds together** – levels 1–10 and up to 60 members, ranks and titles, 90-node Syndicate research, member aid with resources and reinforcements, a store, a weekly ranking, and a shared boss.
+- **Friends and chat** – friend codes, gifts and private messages; full-screen Syndicate, World and Messages chat with one-tap translation.
+- **Lead 12 heroes and your drones** – recruit heroes with combat skills and send drone squads (T1–T10) across a 3D surface map: outposts, rival bunkers, resource deposits Lv1–10 and a boss. Run up to 4 squads at once.
+- **Research 60 technologies** – six branches, including Survival and Command.
+- **A story to survive** – ten chapters from Core 11 to Core 20, each ending with a hard choice: your people or the mission. Two endings.
+- **Something every day** – a 4-hour race with three chests, a 28-day event calendar, radar scans, weekly protocols, an offline scout chest and a login streak.
+- **Collect and go deeper** – 6 collections with 41 pieces that give permanent bonuses, a ladder of six vaults, a doctrine tree, Commander gear and companions.
+- **Six arcade games** – Kestrel: Interception, Circuit Battle, Battery, Storm Run, Colossus and Silent Sector in rotating events. In Colossus your whole Syndicate fights one shared giant.
+- **Dig deeper** – dig out five rock zones around the bunker, from Core 6 to Core 18, to open the Med Bay, Vault, Communication Office, Training Grounds and the Quantum Reactor, which you need for Faraday Core 20.
 - **Your progress, everywhere** – automatic cloud save and a recovery code to move to a new phone. No sign-in required.
 - **A built-in Field Manual** – a wiki for every building, hero and system, in the game and on the website.
-- **10 languages** – English, Greek, German, French, Spanish, Brazilian Portuguese, Italian, Turkish, Polish and Russian. The game starts in your device's language.
+- **14 languages** – English, Greek, German, French, Spanish, Brazilian Portuguese, Italian, Turkish, Polish, Russian, Japanese, Korean, and Simplified and Traditional Chinese. You pick yours on the first launch.
 
 ## Screenshots
 
 <p align="center">
-  <img src="previews/v230_map_deposits_en.jpg" width="200" alt="Surface map with resource deposits" />
-  <img src="previews/v230_deposit_card_en.jpg" width="200" alt="A crystal seam selected, with its load and gather rate" />
-  <img src="previews/v230_gathering_en.jpg" width="200" alt="A squad gathering, with its progress bar" />
-  <img src="previews/v230_crystal_seam_en.jpg" width="200" alt="An energy crystal seam up close" />
+  <img src="previews/v240_zero_hour_en.jpg" width="200" alt="Zero Hour: the opening battle against an AETHER Colossus" />
+  <img src="previews/v240_excavation_en.jpg" width="200" alt="The bunker with the five excavation buildings" />
+  <img src="previews/v240_building_tiers_en.jpg" width="200" alt="The Quantum Reactor at level 20" />
+  <img src="previews/v240_arena_en.jpg" width="200" alt="Arena: real opponents and the weekly league" />
 </p>
 <p align="center">
-  <img src="previews/v230_replay_hero_en.jpg" width="200" alt="Battle replay: a hero's skill fires" />
-  <img src="previews/v230_replay_crit_en.jpg" width="200" alt="Battle replay: damage numbers and a critical hit" />
-  <img src="previews/v230_replay_result_en.jpg" width="200" alt="Battle replay: the result card" />
-  <img src="previews/v230_map_deposits_el.jpg" width="200" alt="Surface map in Greek" />
+  <img src="previews/v240_chat_en.jpg" width="200" alt="Syndicate chat with translation" />
+  <img src="previews/v240_player_card_en.jpg" width="200" alt="A commander's player card" />
+  <img src="previews/v240_profile_en.jpg" width="200" alt="Pick your commander name and portrait" />
+  <img src="previews/v240_arcade_en.jpg" width="200" alt="Colossus, one of the six arcade games" />
 </p>
 <p align="center">
-  <img src="previews/v221_heroes_en.jpg" width="200" alt="Heroes" />
-  <img src="previews/v221_recruitment_en.jpg" width="200" alt="Hero recruitment" />
-  <img src="previews/v221_battle_en.jpg" width="200" alt="Drone Swarm Intercept battle" />
-  <img src="previews/v221_lab_en.jpg" width="200" alt="Research lab" />
+  <img src="previews/v240_collections_en.jpg" width="200" alt="Collections with permanent bonuses" />
+  <img src="previews/v240_race_en.jpg" width="200" alt="The 4-hour race with three chests" />
+  <img src="previews/v240_excavation_el.jpg" width="200" alt="The bunker in Greek" />
+  <img src="previews/v240_chat_el.jpg" width="200" alt="Syndicate chat in Greek" />
 </p>
 
 ## Get the game
@@ -86,7 +85,9 @@ The download link always points to the newest version:
 
 - You play as a guest. No sign-in, email or real name is required.
 - Your progress is saved on your device and, when you're online, to the game server under an anonymous player ID, so you can restore it with your recovery code.
-- The game sends basic gameplay events (for example, "battle finished") to help balance it. Chat messages you send are stored so other players can read them and so abuse can be reported.
+- A photo you upload as your commander picture is only shown to other players after a moderator approves it. You can remove it at any time.
+- Chat and private messages you send are stored so other players can read them and so abuse can be reported. When someone taps **Translate**, the message is translated by the game server.
+- The game sends basic gameplay events (for example, "battle finished") to help balance it.
 - You can delete your account and cloud data at any time in **Settings → Delete Account**.
 - A full privacy policy will be published at [playneuralis.app](https://playneuralis.app).
 
