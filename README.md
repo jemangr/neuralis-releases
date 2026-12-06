@@ -41,6 +41,10 @@ You are their commander. Build, research, defend and strike back.
 - **Something every day** – a 4-hour race with three chests, a 28-day event calendar, radar scans, weekly protocols, an offline scout chest and a login streak.
 - **Collect and go deeper** – 6 collections with 41 pieces that give permanent bonuses, a ladder of six vaults, a doctrine tree, Commander gear and companions.
 - **Six arcade games** – Kestrel: Interception, Circuit Battle, Battery, Storm Run, Colossus and Silent Sector in rotating events. In Colossus your whole Syndicate fights one shared giant.
+- **A bunker that lives** – five survivors with names, needs and moods work your buildings. Keep them fed and rested and they boost output; let them slip and they fall sick until the Med Bay treats them.
+- **Supply drops and EMP storms** – cargo pods parachute onto the map near your base every few hours; send a squad to bring the cargo in. Storms come with a warning: run OVERDRIVE, shelter your crew, or take the hit.
+- **Build a Satellite Uplink** – collect eight rare parts, assemble the dish beside your base, boost every building and open the Orbital Debris Field with satellite wrecks to salvage.
+- **Pip, your bunker robot** – a little hover robot roams the corridors and flies in with your offline chest when you come back.
 - **Dig deeper** – dig out five rock zones around the bunker, from Core 6 to Core 18, to open the Med Bay, Vault, Communication Office, Training Grounds and the Quantum Reactor, which you need for Faraday Core 20.
 - **Your progress, everywhere** – automatic cloud save and a one-time recovery code that moves your account to a new phone. No sign-in required.
 - **A built-in Field Manual** – a wiki for every building, hero and system, in the game and on the website.
@@ -49,22 +53,22 @@ You are their commander. Build, research, defend and strike back.
 ## Screenshots
 
 <p align="center">
-  <img src="previews/v250_world_map_en.jpg" width="200" alt="The new world map: an open desert around your bunker" />
-  <img src="previews/v250_strategic_map_en.jpg" width="200" alt="Strategic map with legend and zoom" />
+  <img src="previews/v260_supply_drop_en.jpg" width="200" alt="A supply drop parachutes onto the world map" />
+  <img src="previews/v260_survivors_en.jpg" width="200" alt="Survivors, the Med Bay and the next EMP storm" />
+  <img src="previews/v260_uplink_en.jpg" width="200" alt="The Satellite Uplink beside your base" />
+  <img src="previews/v260_pip_chest_en.jpg" width="200" alt="Pip brings the offline chest" />
+</p>
+<p align="center">
+  <img src="previews/v250_world_map_en.jpg" width="200" alt="The world map: an open desert around your bunker" />
   <img src="previews/v250_attack_alert_en.jpg" width="200" alt="Incoming-attack alert with radar and timer" />
   <img src="previews/v240_zero_hour_en.jpg" width="200" alt="Zero Hour: the opening battle" />
-</p>
-<p align="center">
   <img src="previews/v240_excavation_en.jpg" width="200" alt="Bunker with the excavation buildings" />
-  <img src="previews/v240_arena_en.jpg" width="200" alt="Arena" />
-  <img src="previews/v240_chat_en.jpg" width="200" alt="Syndicate chat with translation" />
-  <img src="previews/v240_player_card_en.jpg" width="200" alt="Player card" />
 </p>
 <p align="center">
+  <img src="previews/v240_arena_en.jpg" width="200" alt="Arena" />
   <img src="previews/v240_building_tiers_en.jpg" width="200" alt="Quantum Reactor at level 20" />
-  <img src="previews/v240_arcade_en.jpg" width="200" alt="Arcade: Colossus" />
-  <img src="previews/v250_world_map_el.jpg" width="200" alt="World map (Greek)" />
-  <img src="previews/v250_attack_alert_el.jpg" width="200" alt="Incoming attack (Greek)" />
+  <img src="previews/v260_survivors_el.jpg" width="200" alt="Survivors (Greek)" />
+  <img src="previews/v260_supply_drop_el.jpg" width="200" alt="Supply drop (Greek)" />
 </p>
 
 ## Get the game

@@ -1,7 +1,7 @@
 {
-    "apkUrl": "https://github.com/jemangr/neuralis-releases/releases/download/v2.5.0/Neuralis-ZeroHour.apk",
-    "releaseUrl": "https://github.com/jemangr/neuralis-releases/releases/tag/v2.5.0",
-    "versionCode": 38,
-    "version": "2.5.0",
-    "notes": "A new world map: an open desert for 1000 commanders, a strategic map, attacks that march and an incoming-attack alert. Bigger buttons with icons, unique names, a content filter and player reports, and a safer recovery code. Your progress is kept."
+    "apkUrl": "https://github.com/jemangr/neuralis-releases/releases/download/v2.6.0/Neuralis-ZeroHour.apk",
+    "releaseUrl": "https://github.com/jemangr/neuralis-releases/releases/tag/v2.6.0",
+    "versionCode": 39,
+    "version": "2.6.0",
+    "notes": "Your bunker comes alive: five survivors with needs and a Med Bay, EMP storms, supply drops on the map, a Satellite Uplink with an Orbital Debris Field, and Pip the bunker robot. Your progress is kept."
 }
