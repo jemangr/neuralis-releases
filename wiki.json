@@ -1,11 +1,11 @@
 {
- "version": "2.5.0",
- "sourceHash": "bc006b60562765b7",
+ "version": "2.6.0",
+ "sourceHash": "703929c4031d29ed",
  "langs": {
   "en": {
    "title": "Neuralis: Zero Hour wiki",
    "intro": "Everything about surviving in Neuralis: Zero Hour, built from the game data of the current version.",
-   "updated": "Game data version 2.5.0",
+   "updated": "Game data version 2.6.0",
    "sections": [
     {
      "id": "resources",
@@ -1947,6 +1947,57 @@
      ]
     },
     {
+     "id": "living",
+     "title": "Living bunker",
+     "intro": "Your survivors, the EMP storms, the supply drops that fall near the base and the Satellite Uplink you build from rare parts.",
+     "entries": [
+      {
+       "id": "survivors",
+       "title": "Survivors",
+       "image": "Art/Survivors/srv_ivo",
+       "body": [
+        "Every survivor has Energy, Rations, Rest and Trust. At a post a survivor in good shape adds up to +8% output to that building. When needs run low they get sick: each sick survivor costs 4% of all output until they recover. The Med Bay heals them faster. Rest restores them, and their Trust follows the bunker's Trust.",
+        "No Med Bay yet: sick survivors recover slowly on their own. Build one to heal them faster."
+       ]
+      },
+      {
+       "id": "emp_storm",
+       "title": "EMP STORM",
+       "image": "Art/Icons/ico_emp_storm",
+       "body": [
+        "Turn on OVERDRIVE to ride it out (full reward, more Core stress) or move the crew to the shelter (safe, smaller reward). Unprotected, survivors get hurt and output drops by half.",
+        "You get a 30-minute warning before every storm."
+       ]
+      },
+      {
+       "id": "supply_drop",
+       "title": "Supply Drop",
+       "image": "Art/Icons/ico_supply_drop",
+       "body": [
+        "Supply drops land near the base every few hours. Send a squad fast!",
+        "Your supply drop has landed. Secure it before it's gone!"
+       ]
+      },
+      {
+       "id": "uplink",
+       "title": "SATELLITE UPLINK",
+       "image": "Art/Icons/ico_uplink",
+       "body": [
+        "Supply drops, EMP storms you survive, AETHER forts, the last vault floor, PvP wins and excavation digs can all yield a part, at most one per day. After 14 tries without luck the next part is guaranteed.",
+        "+5% output in every building. The Orbital Debris Field is open: 3 satellite wrecks to salvage.",
+        "Antenna Mast, Phased Dish, Signal Amplifier, Transceiver, Gyro Stabilizer, Power Cell, Cooling Unit, Crypto Module"
+       ]
+      },
+      {
+       "id": "pip",
+       "title": "Pip, the bunker robot",
+       "body": [
+        "Pip roams the corridors, brings the chest with everything gathered while you were away and gives tips when you tap it."
+       ]
+      }
+     ]
+    },
+    {
      "id": "events",
      "title": "Events",
      "intro": "Survival mini games run as timed events with their own leaderboard, pass and store. Scores are earned, never bought.",
@@ -2108,7 +2159,7 @@
   "el": {
    "title": "Wiki του Neuralis: Zero Hour",
    "intro": "Όλα όσα χρειάζεσαι για να επιβιώσεις στο Neuralis: Zero Hour, από τα δεδομένα της τρέχουσας έκδοσης.",
-   "updated": "Δεδομένα παιχνιδιού, έκδοση 2.5.0",
+   "updated": "Δεδομένα παιχνιδιού, έκδοση 2.6.0",
    "sections": [
     {
      "id": "resources",
@@ -4045,6 +4096,57 @@
        "title": "Ουρές πορείας",
        "body": [
         "Ξεκινάς με 1 ουρά πορείας. Η 2η ανοίγει στο VIP 3, η 3η στον Πυρήνα Faraday 10, η 4η με την Επιπλέον Ομάδα Πορείας ή στο VIP 8. Η έρευνα Logistics ανοίγει μία νωρίτερα. Ποτέ περισσότερες από 4."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "living",
+     "title": "Ζωντανό καταφύγιο",
+     "intro": "Οι επιζώντες σου, οι καταιγίδες EMP, οι ρίψεις εφοδίων κοντά στη βάση και η Δορυφορική Ζεύξη που φτιάχνεις από σπάνια εξαρτήματα.",
+     "entries": [
+      {
+       "id": "survivors",
+       "title": "Επιζώντες",
+       "image": "Art/Survivors/srv_ivo",
+       "body": [
+        "Κάθε επιζών έχει Ενέργεια, Μερίδες, Ξεκούραση και Πίστη. Σε πόστο, ένας επιζών σε καλή κατάσταση δίνει έως +8% παραγωγή στο κτίριο. Όταν οι ανάγκες του πέσουν, αρρωσταίνει: κάθε άρρωστος κοστίζει 4% σε όλη την παραγωγή μέχρι να γίνει καλά. Το Ιατρείο τους γιατρεύει πιο γρήγορα. Η ξεκούραση τους ανεβάζει, και η Πίστη τους ακολουθεί την Πίστη του καταφυγίου.",
+        "Δεν υπάρχει ακόμα Ιατρείο: οι άρρωστοι γίνονται καλά αργά. Χτίσε ένα για γρηγορότερη θεραπεία."
+       ]
+      },
+      {
+       "id": "emp_storm",
+       "title": "ΚΑΤΑΙΓΙΔΑ EMP",
+       "image": "Art/Icons/ico_emp_storm",
+       "body": [
+        "Άναψε το OVERDRIVE για να την περάσεις (πλήρης ανταμοιβή, περισσότερη πίεση στον Πυρήνα) ή βάλε το πλήρωμα στο καταφύγιο (ασφαλές, μικρότερη ανταμοιβή). Χωρίς προστασία οι επιζώντες τραυματίζονται και η παραγωγή πέφτει στο μισό.",
+        "Θα έχεις προειδοποίηση 30 λεπτών πριν από κάθε καταιγίδα."
+       ]
+      },
+      {
+       "id": "supply_drop",
+       "title": "Ρίψη εφοδίων",
+       "image": "Art/Icons/ico_supply_drop",
+       "body": [
+        "Ρίψεις εφοδίων πέφτουν κοντά στη βάση κάθε λίγες ώρες. Στείλε ομάδα γρήγορα!",
+        "Η ρίψη εφοδίων προσγειώθηκε. Περισυνέλεξέ τη πριν χαθεί!"
+       ]
+      },
+      {
+       "id": "uplink",
+       "title": "ΔΟΡΥΦΟΡΙΚΗ ΖΕΥΞΗ",
+       "image": "Art/Icons/ico_uplink",
+       "body": [
+        "Ρίψεις εφοδίων, καταιγίδες EMP που περνάς, οχυρά AETHER, ο τελευταίος όροφος του θησαυροφυλακίου, νίκες PvP και ανασκαφές μπορούν να δώσουν εξάρτημα, έως ένα τη μέρα. Μετά από 14 άτυχες προσπάθειες, το επόμενο είναι εγγυημένο.",
+        "+5% παραγωγή σε κάθε κτίριο. Το Πεδίο Τροχιακών Συντριμμιών άνοιξε: 3 συντρίμμια δορυφόρων για περισυλλογή.",
+        "Ιστός κεραίας, Φασικό κάτοπτρο, Ενισχυτής σήματος, Πομποδέκτης, Γυροσταθεροποιητής, Κυψέλη ενέργειας, Μονάδα ψύξης, Κρυπτογραφική μονάδα"
+       ]
+      },
+      {
+       "id": "pip",
+       "title": "Pip, το ρομπότ του καταφυγίου",
+       "body": [
+        "Ο Pip γυρίζει στους διαδρόμους, φέρνει το σεντούκι με ό,τι μαζεύτηκε όσο έλειπες και δίνει συμβουλές όταν τον πατάς."
        ]
       }
      ]
