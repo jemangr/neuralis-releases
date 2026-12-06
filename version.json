@@ -1,7 +1,7 @@
 {
-    "apkUrl": "https://github.com/jemangr/neuralis-releases/releases/download/v2.4.0/Neuralis-ZeroHour.apk",
-    "releaseUrl": "https://github.com/jemangr/neuralis-releases/releases/tag/v2.4.0",
-    "versionCode": 37,
-    "version": "2.4.0",
-    "notes": "A fresh start for every survivor: the Zero Hour opening battle, commander profiles, PvP arena and weekly league, Syndicate v2 with friends and member aid, chat with translation, six arcade games and 14 languages. All progress starts again from zero."
+    "apkUrl": "https://github.com/jemangr/neuralis-releases/releases/download/v2.5.0/Neuralis-ZeroHour.apk",
+    "releaseUrl": "https://github.com/jemangr/neuralis-releases/releases/tag/v2.5.0",
+    "versionCode": 38,
+    "version": "2.5.0",
+    "notes": "A new world map: an open desert for 1000 commanders, a strategic map, attacks that march and an incoming-attack alert. Bigger buttons with icons, unique names, a content filter and player reports, and a safer recovery code. Your progress is kept."
 }

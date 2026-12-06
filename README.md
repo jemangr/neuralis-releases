@@ -29,40 +29,42 @@ You are their commander. Build, research, defend and strike back.
 - **Start at Zero Hour** – your first minutes are a three-level survival battle at the bunker gate: build turrets, merge them against the swarm and bring down an AETHER Colossus with your commander's skill.
 - **Build your bunker** – grow 13 facilities up to level 20 in a living 3D cavern. Every building changes its look at levels 1, 5, 10, 15 and 20.
 - **Stay hidden, stay alive** – balance the EMP shield, reactor heat, trust and panic while AETHER scans for you.
-- **Your commander, your face** – pick a public name and one of 12 portraits or upload your own photo, then show it off in one of five frames.
+- **Your commander, your face** – pick a unique public name and one of 12 portraits or upload your own photo, then show it off in one of five frames. Names, profiles and chat are filtered, and any player can be reported.
 - **Fight real players** – attack other commanders' defences in the Arena, take revenge, and climb a weekly league from Bronze to Diamond. Every fight plays out as an animated battle replay.
 - **A Syndicate that holds together** – levels 1–10 and up to 60 members, ranks and titles, 90-node Syndicate research, member aid with resources and reinforcements, a store, a weekly ranking, and a shared boss.
 - **Friends and chat** – friend codes, gifts and private messages; full-screen Syndicate, World and Messages chat with one-tap translation.
-- **Lead 12 heroes and your drones** – recruit heroes with combat skills and send drone squads (T1–T10) across a 3D surface map: outposts, rival bunkers, resource deposits Lv1–10 and a boss. Run up to 4 squads at once.
+- **A living world map** – an open 3D desert for up to 1000 commanders per world, with the AETHER Crater, Signal Towers, outposts, rival bases and resource deposits Lv1–10. Zoom out to the strategic map to see every Syndicate at once.
+- **See attacks coming** – attacks march across the map in real time. When one heads for your bunker, the screen pulses red and a radar counts down to the hit.
+- **Lead 12 heroes and your drones** – recruit heroes with combat skills and send drone squads (T1–T10) across the map. Run up to 4 squads at once.
 - **Research 60 technologies** – six branches, including Survival and Command.
 - **A story to survive** – ten chapters from Core 11 to Core 20, each ending with a hard choice: your people or the mission. Two endings.
 - **Something every day** – a 4-hour race with three chests, a 28-day event calendar, radar scans, weekly protocols, an offline scout chest and a login streak.
 - **Collect and go deeper** – 6 collections with 41 pieces that give permanent bonuses, a ladder of six vaults, a doctrine tree, Commander gear and companions.
 - **Six arcade games** – Kestrel: Interception, Circuit Battle, Battery, Storm Run, Colossus and Silent Sector in rotating events. In Colossus your whole Syndicate fights one shared giant.
 - **Dig deeper** – dig out five rock zones around the bunker, from Core 6 to Core 18, to open the Med Bay, Vault, Communication Office, Training Grounds and the Quantum Reactor, which you need for Faraday Core 20.
-- **Your progress, everywhere** – automatic cloud save and a recovery code to move to a new phone. No sign-in required.
+- **Your progress, everywhere** – automatic cloud save and a one-time recovery code that moves your account to a new phone. No sign-in required.
 - **A built-in Field Manual** – a wiki for every building, hero and system, in the game and on the website.
 - **14 languages** – English, Greek, German, French, Spanish, Brazilian Portuguese, Italian, Turkish, Polish, Russian, Japanese, Korean, and Simplified and Traditional Chinese. You pick yours on the first launch.
 
 ## Screenshots
 
 <p align="center">
-  <img src="previews/v240_zero_hour_en.jpg" width="200" alt="Zero Hour: the opening battle against an AETHER Colossus" />
-  <img src="previews/v240_excavation_en.jpg" width="200" alt="The bunker with the five excavation buildings" />
-  <img src="previews/v240_building_tiers_en.jpg" width="200" alt="The Quantum Reactor at level 20" />
-  <img src="previews/v240_arena_en.jpg" width="200" alt="Arena: real opponents and the weekly league" />
+  <img src="previews/v250_world_map_en.jpg" width="200" alt="The new world map: an open desert around your bunker" />
+  <img src="previews/v250_strategic_map_en.jpg" width="200" alt="Strategic map with legend and zoom" />
+  <img src="previews/v250_attack_alert_en.jpg" width="200" alt="Incoming-attack alert with radar and timer" />
+  <img src="previews/v240_zero_hour_en.jpg" width="200" alt="Zero Hour: the opening battle" />
 </p>
 <p align="center">
+  <img src="previews/v240_excavation_en.jpg" width="200" alt="Bunker with the excavation buildings" />
+  <img src="previews/v240_arena_en.jpg" width="200" alt="Arena" />
   <img src="previews/v240_chat_en.jpg" width="200" alt="Syndicate chat with translation" />
-  <img src="previews/v240_player_card_en.jpg" width="200" alt="A commander's player card" />
-  <img src="previews/v240_profile_en.jpg" width="200" alt="Pick your commander name and portrait" />
-  <img src="previews/v240_arcade_en.jpg" width="200" alt="Colossus, one of the six arcade games" />
+  <img src="previews/v240_player_card_en.jpg" width="200" alt="Player card" />
 </p>
 <p align="center">
-  <img src="previews/v240_collections_en.jpg" width="200" alt="Collections with permanent bonuses" />
-  <img src="previews/v240_race_en.jpg" width="200" alt="The 4-hour race with three chests" />
-  <img src="previews/v240_excavation_el.jpg" width="200" alt="The bunker in Greek" />
-  <img src="previews/v240_chat_el.jpg" width="200" alt="Syndicate chat in Greek" />
+  <img src="previews/v240_building_tiers_en.jpg" width="200" alt="Quantum Reactor at level 20" />
+  <img src="previews/v240_arcade_en.jpg" width="200" alt="Arcade: Colossus" />
+  <img src="previews/v250_world_map_el.jpg" width="200" alt="World map (Greek)" />
+  <img src="previews/v250_attack_alert_el.jpg" width="200" alt="Incoming attack (Greek)" />
 </p>
 
 ## Get the game
