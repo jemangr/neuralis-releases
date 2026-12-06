@@ -1,11 +1,11 @@
 {
- "version": "2.4.0",
- "sourceHash": "db18644317e895bb",
+ "version": "2.5.0",
+ "sourceHash": "bc006b60562765b7",
  "langs": {
   "en": {
    "title": "Neuralis: Zero Hour wiki",
    "intro": "Everything about surviving in Neuralis: Zero Hour, built from the game data of the current version.",
-   "updated": "Game data version 2.4.0",
+   "updated": "Game data version 2.5.0",
    "sections": [
     {
      "id": "resources",
@@ -1142,7 +1142,7 @@
        "id": "comm_office",
        "title": "Communication Office",
        "body": [
-        "Sends and receives syndicate aid. Each level raises how many resources and units you can send and receive, lowers the transfer tax and shortens the trip.",
+        "Sends and receives syndicate aid. Each level: more aid, a lower transfer tax and a shorter trip.",
         "Unlocks at Faraday Core level: 12",
         "Max level: 20",
         "Energy drain per minute: 18"
@@ -2108,7 +2108,7 @@
   "el": {
    "title": "Wiki του Neuralis: Zero Hour",
    "intro": "Όλα όσα χρειάζεσαι για να επιβιώσεις στο Neuralis: Zero Hour, από τα δεδομένα της τρέχουσας έκδοσης.",
-   "updated": "Δεδομένα παιχνιδιού, έκδοση 2.4.0",
+   "updated": "Δεδομένα παιχνιδιού, έκδοση 2.5.0",
    "sections": [
     {
      "id": "resources",
@@ -3245,7 +3245,7 @@
        "id": "comm_office",
        "title": "Γραφείο Επικοινωνίας",
        "body": [
-        "Στέλνει και δέχεται βοήθεια από το συνδικάτο. Κάθε επίπεδο ανεβάζει πόσους πόρους και πόσες μονάδες στέλνεις και δέχεσαι, μειώνει τον φόρο μεταφοράς και κόβει τον χρόνο της διαδρομής.",
+        "Στέλνει και δέχεται βοήθεια από το συνδικάτο. Κάθε επίπεδο: περισσότερη βοήθεια, μικρότερος φόρος, πιο σύντομη διαδρομή.",
         "Ξεκλειδώνει στο επίπεδο Πυρήνα Faraday: 12",
         "Μέγιστο επίπεδο: 20",
         "Κατανάλωση ενέργειας ανά λεπτό: 18"
