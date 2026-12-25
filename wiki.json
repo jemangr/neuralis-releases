@@ -1,11 +1,11 @@
 {
- "version": "2.6.0",
- "sourceHash": "703929c4031d29ed",
+ "version": "2.7.0",
+ "sourceHash": "d4f9e50211b125d5",
  "langs": {
   "en": {
    "title": "Neuralis: Zero Hour wiki",
    "intro": "Everything about surviving in Neuralis: Zero Hour, built from the game data of the current version.",
-   "updated": "Game data version 2.6.0",
+   "updated": "Game data version 2.7.0",
    "sections": [
     {
      "id": "resources",
@@ -1998,6 +1998,79 @@
      ]
     },
     {
+     "id": "warfront",
+     "title": "Gate, hunts and the syndicate",
+     "intro": "Gate turrets and traps, the 7 days of growth, the AETHER Colossus world boss, the Training hall, the Garage, exclusive hero weapons and the Syndicate task board.",
+     "entries": [
+      {
+       "id": "gate",
+       "title": "Gate defence",
+       "image": "Art/Icons/ico_trap_mines",
+       "body": [
+        "Turrets add their power to your defence against commanders and night raids. Traps take a share of every raider's power before the fight (all traps together at most 18%). One upgrade at a time; your Faraday core level sets the highest level.",
+        "Stuns drones at the doors., Long range beams from the gate posts., Freezes raiders on the apron."
+       ]
+      },
+      {
+       "id": "growth",
+       "title": "7 days of growth",
+       "image": "Art/Icons/ico_growth7",
+       "body": [
+        "A 7 day event for new commanders: a new day of tasks opens every day, each task gives points and the points open the chests.",
+        "Day 1: First steps, Day 2: Supplies, Day 3: Research, Day 4: Workshop, Day 5: Battle, Day 6: Command, Day 7: Fortress"
+       ]
+      },
+      {
+       "id": "world_boss",
+       "title": "World boss",
+       "image": "Art/Icons/ico_world_boss",
+       "body": [
+        "Every 6 hours the AETHER Colossus walks from the edge of the map to the AETHER Crater, then circles it. Send squads to it: you have 3 hits each time, all commanders share its hp. When it falls, every hunter gets 40 cores and 3 recruit chips."
+       ]
+      },
+      {
+       "id": "training",
+       "title": "Training hall",
+       "image": "Art/Icons/ico_training_hall",
+       "body": [
+        "Your 5 strongest heroes outside the hall are the pillars: the lowest of their levels is the hall's level. A hero in a slot fights at that level (its own level stays and can't be raised while it trains). Taking a hero out locks the slot for 24h."
+       ]
+      },
+      {
+       "id": "garage",
+       "title": "Garage",
+       "image": "Art/Icons/ico_veh_scout",
+       "body": [
+        "A vehicle rides at the head of one march at a time and is back when the march returns. Pick it on the march screen (the best free one is chosen for you). The scout shortens any march, also to commanders (at most 25%), the armoured carrier saves drones in a fight, the hauler carries more from deposits and gathering.",
+        "Light hover runner: the march gets there sooner",
+        "Heavy hull with twin guns: fewer drones lost, harder hits",
+        "Cargo bed and crane: brings more home, a little slower"
+       ]
+      },
+      {
+       "id": "exclusive_weapons",
+       "title": "Exclusive weapons",
+       "image": "Art/Icons/ico_exw_kael",
+       "body": [
+        "Five heroes have a weapon of their own. Forge it from weapon parts in the hero card, then raise it: every level makes the hero's battle skill and power stronger, and some levels wake a new effect.",
+        "Barrage Carbine: Kael's own carbine: his orbital barrage hits harder",
+        "Pulse Gauntlet: Aria's own gauntlet: her EMP overload weakens the enemy more",
+        "Aegis Shield: Leonidas's own shield and spear: his aegis saves more drones",
+        "Siege Rail: Dante's own railgun: his siege shot hits harder",
+        "Nanite Forge: Mira's own multitool: her nanites save more drones"
+       ]
+      },
+      {
+       "id": "task_board",
+       "title": "Task board",
+       "image": "Art/Icons/ico_star",
+       "body": [
+        "Every day you get 3 tasks and one runs at a time. More stars mean a longer task and more points. You can roll new tasks 1 time a day for free (a started task stays). The points of all members fill the weekly milestones, and every member claims each reached milestone once. A new week starts every Monday (UTC)."
+       ]
+      }
+     ]
+    },
+    {
      "id": "events",
      "title": "Events",
      "intro": "Survival mini games run as timed events with their own leaderboard, pass and store. Scores are earned, never bought.",
@@ -2159,7 +2232,7 @@
   "el": {
    "title": "Wiki του Neuralis: Zero Hour",
    "intro": "Όλα όσα χρειάζεσαι για να επιβιώσεις στο Neuralis: Zero Hour, από τα δεδομένα της τρέχουσας έκδοσης.",
-   "updated": "Δεδομένα παιχνιδιού, έκδοση 2.6.0",
+   "updated": "Δεδομένα παιχνιδιού, έκδοση 2.7.0",
    "sections": [
     {
      "id": "resources",
@@ -4147,6 +4220,79 @@
        "title": "Pip, το ρομπότ του καταφυγίου",
        "body": [
         "Ο Pip γυρίζει στους διαδρόμους, φέρνει το σεντούκι με ό,τι μαζεύτηκε όσο έλειπες και δίνει συμβουλές όταν τον πατάς."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "warfront",
+     "title": "Πύλη, κυνήγια και Συνδικάτο",
+     "intro": "Πυργίσκοι και παγίδες της πύλης, οι 7 μέρες ανάπτυξης, το παγκόσμιο αφεντικό AETHER Colossus, η Αίθουσα εκπαίδευσης, το Γκαράζ, τα αποκλειστικά όπλα των ηρώων και ο Πίνακας εργασιών του Συνδικάτου.",
+     "entries": [
+      {
+       "id": "gate",
+       "title": "Άμυνα πύλης",
+       "image": "Art/Icons/ico_trap_mines",
+       "body": [
+        "Οι πυργίσκοι προσθέτουν τη δύναμή τους στην άμυνά σου απέναντι σε διοικητές και νυχτερινές επιδρομές. Οι παγίδες αφαιρούν ένα μέρος από τη δύναμη κάθε επιδρομέα πριν τη μάχη (όλες μαζί έως 18%). Μία αναβάθμιση τη φορά· το επίπεδο του πυρήνα Faraday ορίζει το μέγιστο.",
+        "Ακινητοποιεί drones στις πόρτες., Δέσμες μεγάλης εμβέλειας από τους στύλους της πύλης., Παγώνει τους επιδρομείς στην είσοδο."
+       ]
+      },
+      {
+       "id": "growth",
+       "title": "7 μέρες ανάπτυξης",
+       "image": "Art/Icons/ico_growth7",
+       "body": [
+        "Εκδήλωση 7 ημερών για νέους διοικητές: κάθε μέρα ανοίγει μια νέα μέρα αποστολών, κάθε αποστολή δίνει πόντους και οι πόντοι ανοίγουν τα σεντούκια.",
+        "Μέρα 1: Πρώτα βήματα, Μέρα 2: Προμήθειες, Μέρα 3: Έρευνα, Μέρα 4: Εργαστήριο, Μέρα 5: Μάχη, Μέρα 6: Διοίκηση, Μέρα 7: Οχυρό"
+       ]
+      },
+      {
+       "id": "world_boss",
+       "title": "Παγκόσμιο boss",
+       "image": "Art/Icons/ico_world_boss",
+       "body": [
+        "Κάθε 6 ώρες ο AETHER Colossus περπατά από την άκρη του χάρτη ως τον Κρατήρα AETHER και μετά γυρίζει γύρω του. Στείλε ομάδες: έχεις 3 χτυπήματα κάθε φορά και όλοι οι διοικητές μοιράζονται τη ζωή του. Όταν πέσει, κάθε κυνηγός παίρνει 40 πυρήνες και 3 μάρκες στρατολόγησης."
+       ]
+      },
+      {
+       "id": "training",
+       "title": "Αίθουσα εκπαίδευσης",
+       "image": "Art/Icons/ico_training_hall",
+       "body": [
+        "Οι 5 πιο δυνατοί ήρωές σου έξω από την αίθουσα είναι οι πυλώνες: το χαμηλότερο επίπεδό τους είναι το επίπεδο της αίθουσας. Ένας ήρωας σε θέση πολεμά σε αυτό το επίπεδο (το δικό του μένει και δεν ανεβαίνει όσο εκπαιδεύεται). Όταν βγάλεις έναν ήρωα, η θέση κλειδώνει για 24 ώρες."
+       ]
+      },
+      {
+       "id": "garage",
+       "title": "Γκαράζ",
+       "image": "Art/Icons/ico_veh_scout",
+       "body": [
+        "Κάθε όχημα πάει μπροστά σε μία πορεία τη φορά και γυρίζει μαζί της. Το διαλέγεις στην οθόνη της πορείας (σου προτείνεται το καλύτερο ελεύθερο). Ο Ανιχνευτής μικραίνει κάθε πορεία, και προς διοικητές (το πολύ 25%), το Θωρακισμένο σώζει drones στη μάχη, το Φορτηγό κουβαλά περισσότερα από κοιτάσματα και συλλογή.",
+        "Ελαφρύ αιωρούμενο όχημα: η πορεία φτάνει νωρίτερα",
+        "Βαρύ σκάφος με δίδυμο πυροβόλο: λιγότερες απώλειες, πιο δυνατά χτυπήματα",
+        "Καρότσα και γερανός: φέρνει περισσότερα, λίγο πιο αργά"
+       ]
+      },
+      {
+       "id": "exclusive_weapons",
+       "title": "Αποκλειστικά όπλα",
+       "image": "Art/Icons/ico_exw_kael",
+       "body": [
+        "Πέντε ήρωες έχουν δικό τους όπλο. Το σφυρηλατείς από εξαρτήματα όπλων στην κάρτα του ήρωα και μετά το ανεβάζεις: κάθε επίπεδο δυναμώνει τη δεξιότητα μάχης και τη δύναμη του ήρωα, και κάποια επίπεδα ξυπνούν νέο εφέ.",
+        "Barrage Carbine: Η δική του καραμπίνα του Kael: το τροχιακό σφυροκόπημά του χτυπά πιο δυνατά",
+        "Pulse Gauntlet: Το δικό της γάντι της Aria: η υπερφόρτωση EMP αδυνατίζει περισσότερο τον εχθρό",
+        "Aegis Shield: Η δική του ασπίδα και λόγχη του Leonidas: η Αιγίδα του σώζει περισσότερα drones",
+        "Siege Rail: Το δικό του railgun του Dante: η βολή πολιορκίας χτυπά πιο δυνατά",
+        "Nanite Forge: Το δικό της πολυεργαλείο της Mira: τα νανίτες σώζουν περισσότερα drones"
+       ]
+      },
+      {
+       "id": "task_board",
+       "title": "Πίνακας εργασιών",
+       "image": "Art/Icons/ico_star",
+       "body": [
+        "Κάθε μέρα παίρνεις 3 εργασίες και τρέχει μία τη φορά. Περισσότερα αστέρια σημαίνουν μεγαλύτερη εργασία και περισσότερους πόντους. Μπορείς να φέρεις νέες εργασίες 1 φορά τη μέρα δωρεάν (όσες ξεκίνησαν μένουν). Οι πόντοι όλων των μελών γεμίζουν τα εβδομαδιαία ορόσημα και κάθε μέλος παίρνει μία φορά κάθε ορόσημο που επιτεύχθηκε. Νέα εβδομάδα κάθε Δευτέρα (UTC)."
        ]
       }
      ]
