@@ -51,6 +51,11 @@ You are their commander. Build, research, defend and strike back.
 - **Training hall, Garage and exclusive weapons** – bring new heroes up to speed at once, send a scout, armoured carrier or hauler at the head of a march, and forge each lead hero's own weapon.
 - **Syndicate task board** – daily tasks for every member and weekly milestones filled together.
 - **7 days of growth** – a first-week event with a new day of tasks every day.
+- **A film, and a story you can see** – the game opens with Zero Hour, a 24-second film with subtitles in 14 languages, followed by illustrated story scenes, hero entrances and music that follows the action.
+- **The Descent** – take a squad down a deep bunker floor by floor, pick a boost before each one, and decide when to leave with the loot. One rule changes every week.
+- **Survivor stories** – five survivors tell their stories in short episodes, and your choices stay with them.
+- **The signal of the day** – one arcade course a day, the same for every player, with one try that counts.
+- **Something to come back to** – three weekly chapters, a Syndicate hour with a shared boss, your week as a short scene, gifts for returning commanders and a bunker dressed for every season.
 - **Dig deeper** – dig out five rock zones around the bunker, from Core 6 to Core 18, to open the Med Bay, Vault, Communication Office, Training Grounds and the Quantum Reactor, which you need for Faraday Core 20.
 - **Your progress, everywhere** – automatic cloud save and a one-time recovery code that moves your account to a new phone. No sign-in required.
 - **A built-in Field Manual** – a wiki for every building, hero and system, in the game and on the website.
@@ -59,22 +64,22 @@ You are their commander. Build, research, defend and strike back.
 ## Screenshots
 
 <p align="center">
+  <img src="previews/v280_film_en.jpg" width="200" alt="The opening film, Zero Hour" />
+  <img src="previews/v280_descent_en.jpg" width="200" alt="The Descent: pick a boost before every floor" />
+  <img src="previews/v280_story_en.jpg" width="200" alt="A survivor story with a choice" />
+  <img src="previews/v280_winter_en.jpg" width="200" alt="The bunker dressed for winter" />
+</p>
+<p align="center">
+  <img src="previews/v280_signal_en.jpg" width="200" alt="The signal of the day" />
+  <img src="previews/v280_chapters_en.jpg" width="200" alt="The weekly chapters" />
+  <img src="previews/v280_syndicate_hour_en.jpg" width="200" alt="The Syndicate hour" />
+  <img src="previews/v280_week_en.jpg" width="200" alt="My week" />
+</p>
+<p align="center">
   <img src="previews/v270_march_battle_en.jpg" width="200" alt="A march column fights where it arrives" />
   <img src="previews/v270_world_boss_en.jpg" width="200" alt="The AETHER Colossus walks across the map" />
-  <img src="previews/v270_gate_en.jpg" width="200" alt="Gate defence: turrets and traps" />
-  <img src="previews/v270_storm_en.jpg" width="200" alt="The living bunker with its working buildings" />
-</p>
-<p align="center">
-  <img src="previews/v270_garage_en.jpg" width="200" alt="The Garage with three march vehicles" />
-  <img src="previews/v270_exweapon_en.jpg" width="200" alt="Kael's exclusive weapon" />
-  <img src="previews/v270_task_board_en.jpg" width="200" alt="The Syndicate task board" />
-  <img src="previews/v270_training_hall_en.jpg" width="200" alt="The Training hall" />
-</p>
-<p align="center">
-  <img src="previews/v260_supply_drop_en.jpg" width="200" alt="A supply drop parachutes onto the world map" />
-  <img src="previews/v260_survivors_en.jpg" width="200" alt="Survivors, the Med Bay and the next EMP storm" />
-  <img src="previews/v270_world_boss_el.jpg" width="200" alt="World boss (Greek)" />
-  <img src="previews/v270_gate_el.jpg" width="200" alt="Gate defence (Greek)" />
+  <img src="previews/v280_film_el.jpg" width="200" alt="The opening film (Greek)" />
+  <img src="previews/v280_descent_el.jpg" width="200" alt="The Descent (Greek)" />
 </p>
 
 ## Get the game
@@ -82,14 +87,14 @@ You are their commander. Build, research, defend and strike back.
 | | How |
 |---|---|
 | **Android** | Tap **Download APK** above, open the file and allow installs from your browser if Android asks. Updates install over the previous version and keep your progress. |
-| **Browser** | Tap **Play Online**. The first load downloads the game once (about 70 MB); after that it starts in seconds. |
+| **Browser** | Tap **Play Online**. The first load downloads the game once (about 95 MB); after that it starts in seconds. |
 
 The download link always points to the newest version:
 `https://github.com/jemangr/neuralis-releases/releases/latest/download/Neuralis-ZeroHour.apk`
 
 ## System requirements
 
-- **Android:** Android 8.0 or newer, 64-bit (ARM64) device, about 80 MB of free space.
+- **Android:** Android 8.0 or newer, 64-bit (ARM64) device. The download is about 180 MB; keep about 500 MB free.
 - **Browser:** a current desktop version of Chrome, Edge, Firefox or Safari with WebGL 2. Phones can play in the browser too, but the Android app runs smoother.
 - An internet connection is needed for cloud save, chat and multiplayer features; the base game also runs offline.
 
