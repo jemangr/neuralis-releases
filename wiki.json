@@ -1,11 +1,11 @@
 {
- "version": "2.7.0",
- "sourceHash": "d4f9e50211b125d5",
+ "version": "2.8.0",
+ "sourceHash": "c22009af45ee5b06",
  "langs": {
   "en": {
    "title": "Neuralis: Zero Hour wiki",
    "intro": "Everything about surviving in Neuralis: Zero Hour, built from the game data of the current version.",
-   "updated": "Game data version 2.7.0",
+   "updated": "Game data version 2.8.0",
    "sections": [
     {
      "id": "resources",
@@ -2071,6 +2071,85 @@
      ]
     },
     {
+     "id": "comeback",
+     "title": "Stories and coming back",
+     "intro": "The signal of the day, the weekly chapters, the descent, the survivors' stories, the Syndicate hour, your week as a short scene, the return program and the seasons.",
+     "entries": [
+      {
+       "id": "signal",
+       "title": "SIGNAL OF THE DAY",
+       "image": "Art/Icons/ico_signal",
+       "body": [
+        "One course, the same for everyone. One try counts.",
+        "After 7 signals, in a row or not, a crate opens."
+       ]
+      },
+      {
+       "id": "chapters",
+       "title": "CHAPTERS",
+       "image": "Art/Icons/ico_chapters",
+       "body": [
+        "Three chapters follow the 7 days of growth. Each runs 7 days with eight tasks, and rewards open at 100 / 200 / 300 points.",
+        "The Surface, The Syndicate, The Crater"
+       ]
+      },
+      {
+       "id": "descent",
+       "title": "Descend",
+       "image": "Art/Icons/ico_fac_vault",
+       "body": [
+        "A key opens a run. Before every floor you take one of 3 boosts; after it you leave with the loot or go one floor deeper. A squad that falls keeps 30% of the bag. A guardian holds the last floor, one rule changes every week, and below it the Abyss goes on.",
+        "Dark Floors: Enemies +10%, loot +25%",
+        "Power Surge: Strike boosts work 50% stronger",
+        "Thin Air: You lose 5 strength on every floor, loot +30%",
+        "Rich Vein: Loot +40%",
+        "Four Doors: 4 boosts to choose from, not 3",
+        "Guardians Awake: Guardians are 20% stronger and pay double"
+       ]
+      },
+      {
+       "id": "survivor_stories",
+       "title": "Survivor stories",
+       "image": "Art/Icons/ico_rest",
+       "body": [
+        "Each of the five survivors tells a story of 5 short episodes, and you choose how each one ends. Your choices stay: a survivor either needs less care or gives more at their post."
+       ]
+      },
+      {
+       "id": "syndicate_hour",
+       "title": "SYNDICATE HOUR",
+       "image": "Art/Icons/ico_syndicate_crest",
+       "body": [
+        "The boss comes for one hour. Every member who joins gives everyone +10% damage, up to +100%."
+       ]
+      },
+      {
+       "id": "my_week",
+       "title": "MY WEEK",
+       "image": "Art/Icons/ico_week",
+       "body": [
+        "Every Sunday the game puts the best moments of your week into a scene of ten seconds. You can share its picture."
+       ]
+      },
+      {
+       "id": "return",
+       "title": "BACK TO THE SHELTER",
+       "image": "Art/Icons/ico_return",
+       "body": [
+        "After 3 / 7 / 14 days away you come back to a 5 day program: a welcome gift that fills your storage, faster building, a 24 hour shield, tasks for every day and one big reward that you pick yourself."
+       ]
+      },
+      {
+       "id": "seasons",
+       "title": "Seasons",
+       "image": "Art/Icons/ico_pip",
+       "body": [
+        "The bunker is dressed for winter, the lunar new year, spring, summer and autumn. It is only for looks: there is nothing to buy or collect."
+       ]
+      }
+     ]
+    },
+    {
      "id": "events",
      "title": "Events",
      "intro": "Survival mini games run as timed events with their own leaderboard, pass and store. Scores are earned, never bought.",
@@ -2232,7 +2311,7 @@
   "el": {
    "title": "Wiki του Neuralis: Zero Hour",
    "intro": "Όλα όσα χρειάζεσαι για να επιβιώσεις στο Neuralis: Zero Hour, από τα δεδομένα της τρέχουσας έκδοσης.",
-   "updated": "Δεδομένα παιχνιδιού, έκδοση 2.7.0",
+   "updated": "Δεδομένα παιχνιδιού, έκδοση 2.8.0",
    "sections": [
     {
      "id": "resources",
@@ -4293,6 +4372,85 @@
        "image": "Art/Icons/ico_star",
        "body": [
         "Κάθε μέρα παίρνεις 3 εργασίες και τρέχει μία τη φορά. Περισσότερα αστέρια σημαίνουν μεγαλύτερη εργασία και περισσότερους πόντους. Μπορείς να φέρεις νέες εργασίες 1 φορά τη μέρα δωρεάν (όσες ξεκίνησαν μένουν). Οι πόντοι όλων των μελών γεμίζουν τα εβδομαδιαία ορόσημα και κάθε μέλος παίρνει μία φορά κάθε ορόσημο που επιτεύχθηκε. Νέα εβδομάδα κάθε Δευτέρα (UTC)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "comeback",
+     "title": "Ιστορίες και επιστροφή",
+     "intro": "Το σήμα της ημέρας, τα κεφάλαια, η κάθοδος, οι ιστορίες των επιζώντων, η ώρα του Συνδικάτου, η εβδομάδα σου, το πρόγραμμα επιστροφής και οι εποχές.",
+     "entries": [
+      {
+       "id": "signal",
+       "title": "ΣΗΜΑ ΤΗΣ ΗΜΕΡΑΣ",
+       "image": "Art/Icons/ico_signal",
+       "body": [
+        "Μία πίστα, ίδια για όλους. Μετράει μία προσπάθεια.",
+        "Μετά από 7 σήματα, συνεχόμενα ή όχι, ανοίγει ένα κιβώτιο."
+       ]
+      },
+      {
+       "id": "chapters",
+       "title": "ΚΕΦΑΛΑΙΑ",
+       "image": "Art/Icons/ico_chapters",
+       "body": [
+        "Μετά τις 7 μέρες ανάπτυξης έρχονται τρία κεφάλαια. Το καθένα κρατά 7 μέρες με οκτώ αποστολές, και οι ανταμοιβές ανοίγουν στους 100 / 200 / 300 πόντους.",
+        "Η Επιφάνεια, Το Συνδικάτο, Ο Κρατήρας"
+       ]
+      },
+      {
+       "id": "descent",
+       "title": "Κάθοδος",
+       "image": "Art/Icons/ico_fac_vault",
+       "body": [
+        "Ένα κλειδί ανοίγει μια κάθοδο. Πριν από κάθε όροφο παίρνεις μία από 3 ενισχύσεις· μετά φεύγεις με τα λάφυρα ή κατεβαίνεις έναν όροφο ακόμη. Μια ομάδα που πέφτει κρατά το 30% του σάκου. Τον τελευταίο όροφο τον κρατά ένας φύλακας, ένας κανόνας αλλάζει κάθε εβδομάδα, και πιο κάτω συνεχίζει η Άβυσσος.",
+        "Σκοτεινοί όροφοι: Εχθροί +10%, λάφυρα +25%",
+        "Υπέρταση: Οι ενισχύσεις κρούσης δουλεύουν 50% πιο δυνατά",
+        "Λίγος αέρας: Χάνεις 5 αντοχή σε κάθε όροφο, λάφυρα +30%",
+        "Πλούσια φλέβα: Λάφυρα +40%",
+        "Τέσσερις πόρτες: Διαλέγεις από 4 ενισχύσεις, όχι 3",
+        "Ξύπνιοι φύλακες: Οι φύλακες είναι 20% πιο δυνατοί και δίνουν διπλά"
+       ]
+      },
+      {
+       "id": "survivor_stories",
+       "title": "Ιστορίες επιζώντων",
+       "image": "Art/Icons/ico_rest",
+       "body": [
+        "Καθένας από τους πέντε επιζώντες λέει μια ιστορία με 5 μικρά επεισόδια, και εσύ διαλέγεις πώς τελειώνει το καθένα. Οι επιλογές μένουν: ο επιζών είτε χρειάζεται λιγότερη φροντίδα είτε αποδίδει περισσότερο στη θέση του."
+       ]
+      },
+      {
+       "id": "syndicate_hour",
+       "title": "ΩΡΑ ΣΥΝΔΙΚΑΤΟΥ",
+       "image": "Art/Icons/ico_syndicate_crest",
+       "body": [
+        "Το boss έρχεται για μία ώρα. Κάθε μέλος που μπαίνει δίνει σε όλους +10% ζημιά, έως +100%."
+       ]
+      },
+      {
+       "id": "my_week",
+       "title": "Η ΒΔΟΜΑΔΑ ΜΟΥ",
+       "image": "Art/Icons/ico_week",
+       "body": [
+        "Κάθε Κυριακή το παιχνίδι βάζει τις καλύτερες στιγμές της εβδομάδας σου σε μια σκηνή δέκα δευτερολέπτων. Μπορείς να μοιραστείς την εικόνα της."
+       ]
+      },
+      {
+       "id": "return",
+       "title": "ΕΠΙΣΤΡΟΦΗ ΣΤΟ ΚΑΤΑΦΥΓΙΟ",
+       "image": "Art/Icons/ico_return",
+       "body": [
+        "Μετά από 3 / 7 / 14 μέρες απουσίας σε περιμένει πρόγραμμα 5 ημερών: δώρο που γεμίζει τις αποθήκες, πιο γρήγορη κατασκευή, ασπίδα 24 ωρών, αποστολές για κάθε μέρα και μια μεγάλη ανταμοιβή που διαλέγεις εσύ."
+       ]
+      },
+      {
+       "id": "seasons",
+       "title": "Εποχές",
+       "image": "Art/Icons/ico_pip",
+       "body": [
+        "Το καταφύγιο στολίζεται για τον χειμώνα, το σεληνιακό νέο έτος, την άνοιξη, το καλοκαίρι και το φθινόπωρο. Είναι μόνο για την όψη: δεν αγοράζεις και δεν μαζεύεις τίποτα."
        ]
       }
      ]
