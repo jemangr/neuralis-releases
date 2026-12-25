@@ -45,6 +45,12 @@ You are their commander. Build, research, defend and strike back.
 - **Supply drops and EMP storms** – cargo pods parachute onto the map near your base every few hours; send a squad to bring the cargo in. Storms come with a warning: run OVERDRIVE, shelter your crew, or take the hit.
 - **Build a Satellite Uplink** – collect eight rare parts, assemble the dish beside your base, boost every building and open the Orbital Debris Field with satellite wrecks to salvage.
 - **Pip, your bunker robot** – a little hover robot roams the corridors and flies in with your offline chest when you come back.
+- **A world in motion** – resources fly into your bar, buildings rise under scaffolding and hum while they work, marches cross the map as columns and fight where they arrive, and the map turns from day to night.
+- **Defend the gate** – EMP, Laser and Cryo turrets and mine and wire traps meet every raider before the fight.
+- **Hunt the world boss** – every 6 hours the AETHER Colossus walks to the AETHER Crater and every commander hits the same giant.
+- **Training hall, Garage and exclusive weapons** – bring new heroes up to speed at once, send a scout, armoured carrier or hauler at the head of a march, and forge each lead hero's own weapon.
+- **Syndicate task board** – daily tasks for every member and weekly milestones filled together.
+- **7 days of growth** – a first-week event with a new day of tasks every day.
 - **Dig deeper** – dig out five rock zones around the bunker, from Core 6 to Core 18, to open the Med Bay, Vault, Communication Office, Training Grounds and the Quantum Reactor, which you need for Faraday Core 20.
 - **Your progress, everywhere** – automatic cloud save and a one-time recovery code that moves your account to a new phone. No sign-in required.
 - **A built-in Field Manual** – a wiki for every building, hero and system, in the game and on the website.
@@ -53,22 +59,22 @@ You are their commander. Build, research, defend and strike back.
 ## Screenshots
 
 <p align="center">
+  <img src="previews/v270_march_battle_en.jpg" width="200" alt="A march column fights where it arrives" />
+  <img src="previews/v270_world_boss_en.jpg" width="200" alt="The AETHER Colossus walks across the map" />
+  <img src="previews/v270_gate_en.jpg" width="200" alt="Gate defence: turrets and traps" />
+  <img src="previews/v270_storm_en.jpg" width="200" alt="The living bunker with its working buildings" />
+</p>
+<p align="center">
+  <img src="previews/v270_garage_en.jpg" width="200" alt="The Garage with three march vehicles" />
+  <img src="previews/v270_exweapon_en.jpg" width="200" alt="Kael's exclusive weapon" />
+  <img src="previews/v270_task_board_en.jpg" width="200" alt="The Syndicate task board" />
+  <img src="previews/v270_training_hall_en.jpg" width="200" alt="The Training hall" />
+</p>
+<p align="center">
   <img src="previews/v260_supply_drop_en.jpg" width="200" alt="A supply drop parachutes onto the world map" />
   <img src="previews/v260_survivors_en.jpg" width="200" alt="Survivors, the Med Bay and the next EMP storm" />
-  <img src="previews/v260_uplink_en.jpg" width="200" alt="The Satellite Uplink beside your base" />
-  <img src="previews/v260_pip_chest_en.jpg" width="200" alt="Pip brings the offline chest" />
-</p>
-<p align="center">
-  <img src="previews/v250_world_map_en.jpg" width="200" alt="The world map: an open desert around your bunker" />
-  <img src="previews/v250_attack_alert_en.jpg" width="200" alt="Incoming-attack alert with radar and timer" />
-  <img src="previews/v240_zero_hour_en.jpg" width="200" alt="Zero Hour: the opening battle" />
-  <img src="previews/v240_excavation_en.jpg" width="200" alt="Bunker with the excavation buildings" />
-</p>
-<p align="center">
-  <img src="previews/v240_arena_en.jpg" width="200" alt="Arena" />
-  <img src="previews/v240_building_tiers_en.jpg" width="200" alt="Quantum Reactor at level 20" />
-  <img src="previews/v260_survivors_el.jpg" width="200" alt="Survivors (Greek)" />
-  <img src="previews/v260_supply_drop_el.jpg" width="200" alt="Supply drop (Greek)" />
+  <img src="previews/v270_world_boss_el.jpg" width="200" alt="World boss (Greek)" />
+  <img src="previews/v270_gate_el.jpg" width="200" alt="Gate defence (Greek)" />
 </p>
 
 ## Get the game
@@ -76,7 +82,7 @@ You are their commander. Build, research, defend and strike back.
 | | How |
 |---|---|
 | **Android** | Tap **Download APK** above, open the file and allow installs from your browser if Android asks. Updates install over the previous version and keep your progress. |
-| **Browser** | Tap **Play Online**. The first load downloads the game once (about 100 MB); after that it starts in seconds. |
+| **Browser** | Tap **Play Online**. The first load downloads the game once (about 70 MB); after that it starts in seconds. |
 
 The download link always points to the newest version:
 `https://github.com/jemangr/neuralis-releases/releases/latest/download/Neuralis-ZeroHour.apk`
