@@ -1,11 +1,11 @@
 {
- "version": "2.8.0",
- "sourceHash": "c22009af45ee5b06",
+ "version": "2.9.0",
+ "sourceHash": "bf0c8a4a89006a87",
  "langs": {
   "en": {
    "title": "Neuralis: Zero Hour wiki",
    "intro": "Everything about surviving in Neuralis: Zero Hour, built from the game data of the current version.",
-   "updated": "Game data version 2.8.0",
+   "updated": "Game data version 2.9.0",
    "sections": [
     {
      "id": "resources",
@@ -2150,6 +2150,54 @@
      ]
     },
     {
+     "id": "together",
+     "title": "Together",
+     "intro": "Syndicate war, visits to friends, decorations, battles you share and the voices of the heroes.",
+     "entries": [
+      {
+       "id": "syndicate_war",
+       "title": "Syndicate War",
+       "image": "Art/Icons/ico_syndicate_crest",
+       "body": [
+        "Every weekend two syndicates fight over nine places. You have 3 attacks a day and lose no units. Whoever brings more points to a place holds it, and stars show what it is worth. Attack together: each comrade adds 10%, up to 50%. Repeating the same place gives less.",
+        "Radio tower, Power station, Crashed satellite, Iron fortress, AETHER crater, Field hospital, Outpost, Great gate, Landing field"
+       ]
+      },
+      {
+       "id": "visit",
+       "title": "Visit",
+       "image": "Art/Icons/ico_nav_bunker",
+       "body": [
+        "Open the bunker of a friend and look around in 3D: their levels, their looks and what they put there. Your help of the day, from there, takes 3 minutes off their next build."
+       ]
+      },
+      {
+       "id": "decorate",
+       "title": "Decorate your bunker",
+       "image": "Art/Icons/ico_star",
+       "body": [
+        "Your bunker has 5 places to decorate. Helping friends opens more things to put there. It is only for looks, with no bonus."
+       ]
+      },
+      {
+       "id": "share_battle",
+       "title": "Share this battle",
+       "image": "Art/Icons/ico_raid_radar",
+       "body": [
+        "Post a battle in the chat, and whoever taps it watches the replay."
+       ]
+      },
+      {
+       "id": "hero_voices",
+       "title": "Hero voices",
+       "image": "Art/Icons/ico_nav_command",
+       "body": [
+        "The twelve heroes speak when they join you, when you put them in a squad and when they use their skill in battle. Greek players hear Greek, everyone else hears English, with the words on the screen in their own language. The loudness is in Settings."
+       ]
+      }
+     ]
+    },
+    {
      "id": "events",
      "title": "Events",
      "intro": "Survival mini games run as timed events with their own leaderboard, pass and store. Scores are earned, never bought.",
@@ -2311,7 +2359,7 @@
   "el": {
    "title": "Wiki του Neuralis: Zero Hour",
    "intro": "Όλα όσα χρειάζεσαι για να επιβιώσεις στο Neuralis: Zero Hour, από τα δεδομένα της τρέχουσας έκδοσης.",
-   "updated": "Δεδομένα παιχνιδιού, έκδοση 2.8.0",
+   "updated": "Δεδομένα παιχνιδιού, έκδοση 2.9.0",
    "sections": [
     {
      "id": "resources",
@@ -4451,6 +4499,54 @@
        "image": "Art/Icons/ico_pip",
        "body": [
         "Το καταφύγιο στολίζεται για τον χειμώνα, το σεληνιακό νέο έτος, την άνοιξη, το καλοκαίρι και το φθινόπωρο. Είναι μόνο για την όψη: δεν αγοράζεις και δεν μαζεύεις τίποτα."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "together",
+     "title": "Μαζί",
+     "intro": "Ο πόλεμος των Συνδικάτων, οι επισκέψεις σε φίλους, η διακόσμηση, οι μάχες που μοιράζεσαι και οι φωνές των ηρώων.",
+     "entries": [
+      {
+       "id": "syndicate_war",
+       "title": "Πόλεμος Συνδικάτων",
+       "image": "Art/Icons/ico_syndicate_crest",
+       "body": [
+        "Κάθε Σαββατοκύριακο δύο συνδικάτα διεκδικούν εννέα σημεία. Έχεις 3 επιθέσεις τη μέρα και δεν χάνεις μονάδες. Όποιος φέρει περισσότερους πόντους σε ένα σημείο το κρατά, και τα αστέρια δείχνουν την αξία του. Χτυπήστε μαζί: κάθε σύντροφος δίνει +10%, έως 50%. Στο ίδιο σημείο ξανά παίρνεις λιγότερα.",
+        "Πύργος ασυρμάτου, Σταθμός ενέργειας, Πεσμένος δορυφόρος, Σιδερένιο φρούριο, Κρατήρας AETHER, Νοσοκομείο εκστρατείας, Φυλάκιο, Μεγάλη πύλη, Πεδίο προσγείωσης"
+       ]
+      },
+      {
+       "id": "visit",
+       "title": "Επίσκεψη",
+       "image": "Art/Icons/ico_nav_bunker",
+       "body": [
+        "Άνοιξε το καταφύγιο ενός φίλου και δες το σε 3D: τα επίπεδά του, την όψη του και ό,τι έχει βάλει εκεί. Η βοήθεια της ημέρας, από εκεί, κόβει 3 λεπτά από την επόμενη κατασκευή του."
+       ]
+      },
+      {
+       "id": "decorate",
+       "title": "Διακόσμησε το καταφύγιό σου",
+       "image": "Art/Icons/ico_star",
+       "body": [
+        "Το καταφύγιό σου έχει 5 θέσεις για διακόσμηση. Όσο βοηθάς φίλους, ανοίγουν περισσότερα πράγματα. Είναι μόνο για την όψη, χωρίς μπόνους."
+       ]
+      },
+      {
+       "id": "share_battle",
+       "title": "Μοιράσου τη μάχη",
+       "image": "Art/Icons/ico_raid_radar",
+       "body": [
+        "Στείλε μια μάχη στη συνομιλία και όποιος την πατήσει βλέπει την επανάληψη."
+       ]
+      },
+      {
+       "id": "hero_voices",
+       "title": "Φωνές ηρώων",
+       "image": "Art/Icons/ico_nav_command",
+       "body": [
+        "Οι δώδεκα ήρωες μιλούν όταν έρχονται κοντά σου, όταν τους βάζεις σε ομάδα και όταν χρησιμοποιούν τη δεξιότητά τους στη μάχη. Στα ελληνικά ακούς ελληνικά και στις άλλες γλώσσες αγγλικά, με τα λόγια γραμμένα στη γλώσσα σου. Η ένταση είναι στις Ρυθμίσεις."
        ]
       }
      ]
