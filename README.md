@@ -56,6 +56,10 @@ You are their commander. Build, research, defend and strike back.
 - **Survivor stories** – five survivors tell their stories in short episodes, and your choices stay with them.
 - **The signal of the day** – one arcade course a day, the same for every player, with one try that counts.
 - **Something to come back to** – three weekly chapters, a Syndicate hour with a shared boss, your week as a short scene, gifts for returning commanders and a bunker dressed for every season.
+- **Heroes with a voice** – twelve heroes speak in English or Greek, with the words on the screen in 14 languages and a volume of their own.
+- **Syndicate war** – every weekend two Syndicates fight over nine places, with three attacks a day and no units lost.
+- **Visit your friends** – look around a friend's bunker in 3D, decorate your own, and share your battles in the chat.
+- **Comfortable for everyone** – three text sizes and colours for colour blindness.
 - **Dig deeper** – dig out five rock zones around the bunker, from Core 6 to Core 18, to open the Med Bay, Vault, Communication Office, Training Grounds and the Quantum Reactor, which you need for Faraday Core 20.
 - **Your progress, everywhere** – automatic cloud save and a one-time recovery code that moves your account to a new phone. No sign-in required.
 - **A built-in Field Manual** – a wiki for every building, hero and system, in the game and on the website.
@@ -63,6 +67,12 @@ You are their commander. Build, research, defend and strike back.
 
 ## Screenshots
 
+<p align="center">
+  <img src="previews/v290_war_en.jpg" width="200" alt="Syndicate war over nine places" />
+  <img src="previews/v290_visit_en.jpg" width="200" alt="A visit to a friend's bunker" />
+  <img src="previews/v290_now_en.jpg" width="200" alt="All events behind one tile" />
+  <img src="previews/v290_voice_en.jpg" width="200" alt="A hero speaks, with the words on the screen" />
+</p>
 <p align="center">
   <img src="previews/v280_film_en.jpg" width="200" alt="The opening film, Zero Hour" />
   <img src="previews/v280_descent_en.jpg" width="200" alt="The Descent: pick a boost before every floor" />
@@ -87,7 +97,7 @@ You are their commander. Build, research, defend and strike back.
 | | How |
 |---|---|
 | **Android** | Tap **Download APK** above, open the file and allow installs from your browser if Android asks. Updates install over the previous version and keep your progress. |
-| **Browser** | Tap **Play Online**. The first load downloads the game once (about 95 MB); after that it starts in seconds. |
+| **Browser** | Tap **Play Online**. The first load downloads the game once (about 100 MB); after that it starts in seconds. |
 
 The download link always points to the newest version:
 `https://github.com/jemangr/neuralis-releases/releases/latest/download/Neuralis-ZeroHour.apk`
@@ -105,6 +115,7 @@ The download link always points to the newest version:
 - A photo you upload as your commander picture is only shown to other players after a moderator approves it. You can remove it at any time.
 - Chat and private messages you send are stored so other players can read them and so abuse can be reported. When someone taps **Translate**, the message is translated by the game server.
 - The game sends basic gameplay events (for example, "battle finished") to help balance it.
+- If the game breaks, it sends an error report without your name or account. You can turn this off in **Settings**.
 - You can delete your account and cloud data at any time in **Settings → Delete Account**.
 - A full privacy policy will be published at [playneuralis.app](https://playneuralis.app).
 
